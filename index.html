@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="ru" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SteamPulse — скидки и новости Steam</title>
+  <meta name="description" content="SteamPulse — агрегатор скидок, бесплатных раздач и новостей Steam. Поиск, фильтры и сортировка в реальном времени." />
+  <meta name="theme-color" content="#080B12" />
+
+  <!-- Фавиконка (inline SVG, чтобы не тянуть лишний файл) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E" />
+
+  <!-- Шрифты -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS (Play CDN). Для продакшена лучше собрать Tailwind CLI — CDN рассчитан на прототипы -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Кастомная тема: графит + неоновый синий + изумруд
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: {
+              950: '#080B12',
+              900: '#0B1018',
+              850: '#0F1520',
+              800: '#131B29',
+              700: '#1B2536',
+              600: '#26344A'
+            },
+            neon: {
+              300: '#93C5FD',
+              400: '#60A5FA',
+              500: '#3B82F6',
+              600: '#2563EB'
+            },
+            steam: '#66C0F4'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+            display: ['"Space Grotesk"', 'Inter', 'sans-serif']
+          },
+          boxShadow: {
+            card: '0 12px 32px -16px rgba(0,0,0,.9)',
+            glow: '0 0 0 1px rgba(59,130,246,.35), 0 18px 45px -18px rgba(59,130,246,.55)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root { color-scheme: dark; }
+    html { scroll-behavior: smooth; }
+    body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    ::selection { background: rgba(59, 130, 246, .35); color: #fff; }
+
+    /* Скроллбар в стиле Steam */
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: #0B1018; }
+    ::-webkit-scrollbar-thumb { background: #26344A; border: 2px solid #0B1018; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #3B82F6; }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Обрезка текста в N строк */
+    .clamp-1, .clamp-2, .clamp-3 { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+    .clamp-1 { -webkit-line-clamp: 1; }
+    .clamp-2 { -webkit-line-clamp: 2; }
+    .clamp-3 { -webkit-line-clamp: 3; }
+
+    /* Плавное появление карточек (со stagger-задержкой из JS) */
+    @keyframes cardIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+    .card-in { animation: cardIn .45s cubic-bezier(.22, 1, .36, 1) both; }
+
+    /* Скелетон-загрузка */
+    @keyframes shimmer { 100% { transform: translateX(100%); } }
+    .skeleton { position: relative; overflow: hidden; }
+    .skeleton::after {
+      content: ''; position: absolute; inset: 0; transform: translateX(-100%);
+      background: linear-gradient(90deg, transparent, rgba(148, 163, 184, .09), transparent);
+      animation: shimmer 1.4s infinite;
+    }
+
+    /* Активная кнопка фильтра */
+    .filter-btn[aria-pressed="true"] {
+      background: linear-gradient(135deg, rgba(59, 130, 246, .22), rgba(16, 185, 129, .16));
+      border-color: rgba(59, 130, 246, .6);
+      color: #fff;
+      box-shadow: 0 0 24px -8px rgba(59, 130, 246, .95);
+    }
+    .filter-btn[aria-pressed="true"] .count-pill { background: rgba(255, 255, 255, .16); color: #fff; }
+
+    /* Подсветка совпадений поиска */
+    mark { background: rgba(52, 211, 153, .22); color: #6EE7B7; border-radius: 4px; padding: 0 2px; }
+
+    /* Фоновая сетка */
+    .bg-grid {
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, .05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, .05) 1px, transparent 1px);
+      background-size: 46px 46px;
+      mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
+    }
+
+    /* Стрелка у select */
+    select { appearance: none; -webkit-appearance: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-ink-950 font-sans text-slate-300 antialiased">
+
+  <!-- ================= ФОНОВЫЙ ДЕКОР ================= -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute inset-0 bg-grid"></div>
+    <div class="absolute -left-40 -top-40 h-[520px] w-[520px] rounded-full bg-neon-600/20 blur-[130px]"></div>
+    <div class="absolute -right-32 top-24 h-[460px] w-[460px] rounded-full bg-emerald-500/10 blur-[130px]"></div>
+    <div class="absolute bottom-0 left-1/3 h-[380px] w-[380px] rounded-full bg-indigo-600/10 blur-[130px]"></div>
+  </div>
+
+  <!-- ================= ШАПКА ================= -->
+  <header class="sticky top-0 z-50 border-b border-white/5 bg-ink-950/85 backdrop-blur-xl">
+    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+
+      <!-- Ряд 1: логотип + поиск + статус источника данных -->
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-3 py-3">
+
+        <!-- Логотип -->
+        <a href="#" class="group flex shrink-0 items-center gap-2.5" aria-label="SteamPulse — на главную">
+          <span class="relative grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-neon-500 to-emerald-500 shadow-[0_10px_26px_-10px_rgba(59,130,246,1)] transition group-hover:scale-105">
+            <svg viewBox="0 0 24 24" class="h-5 w-5 text-ink-950" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12h4l2.5-7 4 14L16 12h5" />
+            </svg>
+            <span class="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 animate-pulse rounded-full bg-emerald-300 ring-2 ring-ink-950"></span>
+          </span>
+          <span class="leading-none">
+            <span class="block font-display text-xl font-bold tracking-tight text-white">Steam<span class="text-neon-400">Pulse</span></span>
+            <span class="mt-1 hidden text-[11px] uppercase tracking-[.18em] text-slate-500 sm:block">скидки · новости</span>
+          </span>
+        </a>
+
+        <!-- Поиск в реальном времени -->
+        <div class="order-3 w-full lg:order-none lg:w-auto lg:max-w-xl lg:flex-1">
+          <div class="relative">
+            <svg viewBox="0 0 24 24" class="pointer-events-none absolute left-3.5 top-1/2 h-4.5 w-4.5 -translate-y-1/2 text-slate-500" style="height:18px;width:18px" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <circle cx="11" cy="11" r="7" /><path d="m20 20-3.2-3.2" />
+            </svg>
+            <input
+              id="search"
+              type="search"
+              autocomplete="off"
+              placeholder="Поиск игры или новости…"
+              aria-label="Поиск по названию"
+              class="w-full rounded-xl border border-white/10 bg-white/[0.04] py-2.5 pl-11 pr-24 text-sm text-white placeholder:text-slate-500 transition focus:border-neon-500/60 focus:bg-white/[0.06] focus:outline-none focus:ring-2 focus:ring-neon-500/30" />
+            <!-- Кнопка очистки -->
+            <button id="clear-search" type="button" aria-label="Очистить поиск"
+              class="absolute right-14 top-1/2 hidden -translate-y-1/2 rounded-lg p-1.5 text-slate-500 transition hover:bg-white/10 hover:text-white">
+              <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12" /></svg>
+            </button>
+            <!-- Подсказка горячей клавиши -->
+            <kbd class="pointer-events-none absolute right-3 top-1/2 hidden -translate-y-1/2 rounded-md border border-white/10 bg-white/5 px-2 py-1 font-sans text-[11px] text-slate-500 lg:block">/</kbd>
+          </div>
+        </div>
+
+        <!-- Индикатор источника данных -->
+        <div id="source-pill" title="Источник данных"
+          class="ml-auto hidden items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 text-xs text-slate-400 sm:flex">
+          <span id="source-dot" class="h-2 w-2 rounded-full bg-amber-400"></span>
+          <span id="source-text">загрузка…</span>
+        </div>
+      </div>
+
+      <!-- Ряд 2: фильтры по категориям -->
+      <nav class="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-3" aria-label="Фильтры по категориям">
+        <button type="button" data-filter="all" aria-pressed="true"
+          class="filter-btn flex shrink-0 items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2 text-sm font-medium text-slate-400 transition hover:border-white/20 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neon-500/50">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          Все <span data-count="all" class="count-pill rounded-md bg-white/5 px-1.5 py-0.5 text-[11px] text-slate-500">0</span>
+        </button>
+
+        <button type="button" data-filter="deals" aria-pressed="false"
+          class="filter-btn flex shrink-0 items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2 text-sm font-medium text-slate-400 transition hover:border-white/20 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neon-500/50">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 5 5 19"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>
+          Скидки <span data-count="deals" class="count-pill rounded-md bg-white/5 px-1.5 py-0.5 text-[11px] text-slate-500">0</span>
+        </button>
+
+        <button type="button" data-filter="news" aria-pressed="false"
+          class="filter-btn flex shrink-0 items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2 text-sm font-medium text-slate-400 transition hover:border-white/20 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neon-500/50">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H5a1 1 0 0 1-1-1z"/><path d="M17 8h3v9a2 2 0 0 1-2 2"/><path d="M7 8h7M7 12h7M7 16h4"/></svg>
+          Новости <span data-count="news" class="count-pill rounded-md bg-white/5 px-1.5 py-0.5 text-[11px] text-slate-500">0</span>
+        </button>
+
+        <button type="button" data-filter="free" aria-pressed="false"
+          class="filter-btn flex shrink-0 items-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2 text-sm font-medium text-slate-400 transition hover:border-white/20 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neon-500/50">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v8H4v-8"/><path d="M2 7h20v5H2z"/><path d="M12 20V7"/><path d="M12 7S10.5 3 8 3a2.5 2.5 0 0 0 0 5"/><path d="M12 7s1.5-4 4-4a2.5 2.5 0 0 1 0 5"/></svg>
+          Бесплатно <span data-count="free" class="count-pill rounded-md bg-white/5 px-1.5 py-0.5 text-[11px] text-slate-500">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= ОСНОВНОЙ КОНТЕНТ ================= -->
+  <main class="mx-auto w-full max-w-7xl px-4 pb-20 pt-8 sm:px-6 lg:px-8">
+
+    <!-- Заголовок + статистика -->
+    <section class="mb-8">
+      <div class="inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1 text-xs font-medium text-emerald-300">
+        <span class="relative flex h-2 w-2">
+          <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+        </span>
+        Лента обновляется автоматически
+      </div>
+
+      <h1 class="mt-4 font-display text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
+        Скидки и новости
+        <span class="bg-gradient-to-r from-neon-400 via-steam to-emerald-400 bg-clip-text text-transparent">Steam</span>
+      </h1>
+      <p class="mt-3 max-w-2xl text-sm text-slate-400 sm:text-base">
+        Свежие распродажи, бесплатные игры и главные события игрового мира — в одной ленте.
+        Ищи, фильтруй и переходи в Steam в один клик.
+      </p>
+
+      <!-- Плашки статистики -->
+      <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
+        <div class="rounded-2xl border border-white/5 bg-ink-850/70 p-4">
+          <div class="text-[11px] uppercase tracking-wider text-slate-500">Скидок в ленте</div>
+          <div id="stat-deals" class="mt-1 font-display text-2xl font-bold text-white">—</div>
+        </div>
+        <div class="rounded-2xl border border-emerald-400/15 bg-emerald-400/[0.06] p-4">
+          <div class="text-[11px] uppercase tracking-wider text-emerald-300/70">Макс. скидка</div>
+          <div id="stat-max" class="mt-1 font-display text-2xl font-bold text-emerald-300">—</div>
+        </div>
+        <div class="rounded-2xl border border-white/5 bg-ink-850/70 p-4">
+          <div class="text-[11px] uppercase tracking-wider text-slate-500">Бесплатно</div>
+          <div id="stat-free" class="mt-1 font-display text-2xl font-bold text-white">—</div>
+        </div>
+        <div class="rounded-2xl border border-white/5 bg-ink-850/70 p-4">
+          <div class="text-[11px] uppercase tracking-wider text-slate-500">Обновлено</div>
+          <div id="stat-updated" class="mt-1 font-display text-sm font-semibold text-slate-300">—</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Панель сортировки -->
+    <section class="mb-6 flex flex-col gap-3 rounded-2xl border border-white/5 bg-ink-850/60 p-4 sm:flex-row sm:items-center sm:justify-between">
+      <div class="flex flex-wrap items-center gap-3">
+        <p id="counter" aria-live="polite" class="text-sm text-slate-400">Загружаем ленту…</p>
+        <button id="reset-filters" type="button"
+          class="hidden items-center gap-1.5 rounded-lg border border-white/10 px-2.5 py-1 text-xs text-slate-400 transition hover:border-neon-500/50 hover:text-white">
+          <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          Сбросить фильтры
+        </button>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <label for="sort" class="shrink-0 text-sm text-slate-500">Сортировка:</label>
+        <div class="relative flex-1 sm:flex-none">
+          <select id="sort"
+            class="w-full cursor-pointer rounded-xl border border-white/10 bg-ink-800 py-2.5 pl-3.5 pr-10 text-sm font-medium text-white transition hover:border-white/20 focus:border-neon-500/60 focus:outline-none focus:ring-2 focus:ring-neon-500/30 sm:w-56">
+            <option value="discount">По размеру скидки</option>
+            <option value="new">Сначала новые</option>
+            <option value="popular">По популярности</option>
+          </select>
+          <svg viewBox="0 0 24 24" class="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Скелетоны на время загрузки -->
+    <div id="skeleton" class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div>
+
+    <!-- Сетка карточек -->
+    <div id="grid" class="hidden grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div>
+
+    <!-- Пустое состояние -->
+    <div id="empty" class="hidden flex-col items-center justify-center rounded-3xl border border-dashed border-white/10 bg-ink-850/40 px-6 py-20 text-center">
+      <div class="grid h-16 w-16 place-items-center rounded-2xl bg-white/5">
+        <svg viewBox="0 0 24 24" class="h-7 w-7 text-slate-500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+      </div>
+      <h3 class="mt-5 font-display text-xl font-semibold text-white">Ничего не найдено</h3>
+      <p id="empty-text" class="mt-2 max-w-sm text-sm text-slate-400">Попробуй изменить запрос или выбрать другую категорию.</p>
+      <button id="empty-reset" type="button"
+        class="mt-6 rounded-xl bg-neon-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-neon-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neon-400">
+        Показать всё
+      </button>
+    </div>
+
+    <noscript>
+      <div class="mt-8 rounded-2xl border border-amber-400/30 bg-amber-400/10 p-4 text-sm text-amber-200">
+        Для работы ленты SteamPulse необходимо включить JavaScript в браузере.
+      </div>
+    </noscript>
+  </main>
+
+  <!-- ================= ПОДВАЛ ================= -->
+  <footer class="border-t border-white/5 bg-ink-900/60">
+    <div class="mx-auto flex w-full max-w-7xl flex-col gap-3 px-4 py-8 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+      <p>© 2026 <span class="font-display font-semibold text-slate-300">Steam<span class="text-neon-400">Pulse</span></span> — демо-агрегатор. Цены и новости тестовые.</p>
+      <p class="flex items-center gap-2">
+        Данные обновляются Python-скриптом из
+        <code class="rounded-md border border-white/10 bg-white/5 px-1.5 py-0.5 text-xs text-slate-400">data.json</code>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       ЛОГИКА ПРИЛОЖЕНИЯ (Vanilla JS)
+       ============================================================ -->
+  <script>
+  (function () {
+    'use strict';
+
+    /* ==========================================================
+       1. РЕЗЕРВНЫЕ ДАННЫЕ (используются, если data.json недоступен,
+          например при открытии index.html двойным кликом — file://)
+
+          Формат data.json, который должен генерировать Python-скрипт:
+          {
+            "updated_at": "2026-11-27T09:00:00+03:00",
+            "items": [
+              {
+                "id": "cyberpunk-2077",
+                "type": "deal",              // deal | free | news
+                "title": "Cyberpunk 2077",
+                "genre": "RPG · Экшен",      // для deal/free
+                "app_id": 1091500,           // подставит обложку и ссылку автоматически
+                "image": "https://...",      // необязательно, если есть app_id
+                "old_price": 2499,           // руб.
+                "price": 749,                // руб.
+                "discount": 70,              // %, можно не передавать — посчитается сам
+                "popularity": 98,            // 0..100
+                "date": "2026-11-25",        // YYYY-MM-DD
+                "url": "https://...",        // необязательно, если есть app_id
+                "excerpt": "…",              // для news (анонс в 2 строки)
+                "source": "Steam News"       // для news
+              }
+            ]
+          }
+       ========================================================== */
+    const FALLBACK_DATA = {
+      updated_at: '2026-11-27T09:00:00+03:00',
+      items: [
+        {
+          id: 'cyberpunk-2077', type: 'deal', title: 'Cyberpunk 2077',
+          genre: 'RPG · Экшен · Открытый мир', app_id: 1091500,
+          old_price: 2499, price: 749, discount: 70, popularity: 98, date: '2026-11-25'
+        },
+        {
+          id: 'red-dead-redemption-2', type: 'deal', title: 'Red Dead Redemption 2',
+          genre: 'Экшен · Приключения · Вестерн', app_id: 1174180,
+          old_price: 2499, price: 824, discount: 67, popularity: 95, date: '2026-11-24'
+        },
+        {
+          id: 'baldurs-gate-3', type: 'deal', title: "Baldur's Gate 3",
+          genre: 'RPG · Пошаговая · Кооператив', app_id: 1086940,
+          old_price: 1999, price: 1599, discount: 20, popularity: 97, date: '2026-11-26'
+        },
+        {
+          id: 'elden-ring', type: 'deal', title: 'ELDEN RING',
+          genre: 'Souls-like · RPG · Открытый мир', app_id: 1245620,
+          old_price: 3499, price: 2099, discount: 40, popularity: 96, date: '2026-11-22'
+        },
+        {
+          id: 'hogwarts-legacy', type: 'deal', title: 'Hogwarts Legacy',
+          genre: 'Приключения · RPG · Магия', app_id: 990080,
+          old_price: 2999, price: 599, discount: 80, popularity: 88, date: '2026-11-26'
+        },
+        {
+          id: 'helldivers-2', type: 'deal', title: 'HELLDIVERS 2',
+          genre: 'Шутер · Кооператив · Экшен', app_id: 553850,
+          old_price: 1999, price: 1399, discount: 30, popularity: 92, date: '2026-11-25'
+        },
+        {
+          id: 'witcher-3', type: 'deal', title: 'The Witcher 3: Wild Hunt',
+          genre: 'RPG · Открытый мир · Фэнтези', app_id: 292030,
+          old_price: 999, price: 199, discount: 80, popularity: 94, date: '2026-11-21'
+        },
+        {
+          id: 'terraria', type: 'deal', title: 'Terraria',
+          genre: 'Песочница · Выживание · 2D', app_id: 105600,
+          old_price: 349, price: 174, discount: 50, popularity: 85, date: '2026-11-20'
+        },
+        {
+          id: 'counter-strike-2', type: 'free', title: 'Counter-Strike 2',
+          genre: 'Шутер · Соревновательный · FPS', app_id: 730,
+          price: 0, popularity: 99, date: '2026-11-19'
+        },
+        {
+          id: 'warframe', type: 'free', title: 'Warframe',
+          genre: 'Экшен · MMO · Кооператив', app_id: 230410,
+          price: 0, popularity: 81, date: '2026-11-18'
+        },
+        {
+          id: 'apex-legends', type: 'free', title: 'Apex Legends',
+          genre: 'Battle Royale · Шутер · Герои', app_id: 1172470,
+          price: 0, popularity: 84, date: '2026-11-17'
+        },
+        {
+          id: 'news-cs2-mirage', type: 'news',
+          title: 'Counter-Strike 2: новый сезон Premier и переработанная Mirage',
+          excerpt: 'Valve обновила геометрию точек, добавила переработанный рейтинг Premier и починила регистрацию попаданий. Сезон стартует уже на этой неделе.',
+          app_id: 730, source: 'Steam News', date: '2026-11-26', popularity: 93,
+          url: 'https://store.steampowered.com/news/app/730'
+        },
+        {
+          id: 'news-helldivers-warbond', type: 'news',
+          title: 'HELLDIVERS 2: Warbond «Steel Legion» и новое вторжение',
+          excerpt: 'Разработчики выкатили новый боевой пропуск с бронёй и плазменным оружием, а на карте появился фронт с усиленными отрядами противника.',
+          app_id: 553850, source: 'Steam News', date: '2026-11-25', popularity: 87,
+          url: 'https://store.steampowered.com/news/app/553850'
+        },
+        {
+          id: 'news-nightreign', type: 'news',
+          title: 'ELDEN RING NIGHTREIGN: обновление Deep of Night и новый Nightfarer',
+          excerpt: 'FromSoftware добавила усложнённый режим с рейтингом, нового играбельного героя и переработала баланс кооперативных экспедиций.',
+          app_id: 2622380, source: 'Steam News', date: '2026-11-23', popularity: 90,
+          url: 'https://store.steampowered.com/news/app/2622380'
+        },
+        {
+          id: 'news-winter-sale', type: 'news',
+          title: 'Зимняя распродажа Steam начнётся 18 декабря',
+          excerpt: 'Valve подтвердила даты главной распродажи года: две недели скидок, коллекционные карточки и традиционный Steam Awards с голосованием игроков.',
+          app_id: 1675200, source: 'Steam Blog', date: '2026-11-21', popularity: 96,
+          url: 'https://store.steampowered.com/news/'
+        }
+      ]
+    };
+
+    /* ==========================================================
+       2. СОСТОЯНИЕ ПРИЛОЖЕНИЯ
+       ========================================================== */
+    const state = {
+      items: [],        // все карточки
+      filter: 'all',    // all | deals | news | free
+      query: '',        // строка поиска
+      sort: 'discount', // discount | new | popular
+      source: 'demo',   // demo | data.json
+      updatedAt: null
+    };
+
+    /* ==========================================================
+       3. DOM-ССЫЛКИ
+       ========================================================== */
+    const $ = (sel) => document.querySelector(sel);
+    const grid          = $('#grid');
+    const skeleton      = $('#skeleton');
+    const emptyState    = $('#empty');
+    const emptyText     = $('#empty-text');
+    const counter       = $('#counter');
+    const searchInput   = $('#search');
+    const clearBtn      = $('#clear-search');
+    const sortSelect    = $('#sort');
+    const resetBtn      = $('#reset-filters');
+    const emptyResetBtn = $('#empty-reset');
+    const filterButtons = Array.from(document.querySelectorAll('[data-filter]'));
+
+    /* ==========================================================
+       4. УТИЛИТЫ
+       ========================================================== */
+
+    // Экранирование HTML — данные приходят из внешнего JSON, XSS не пройдёт
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // Цена в рублях: 1999 -> "1 999 ₽"
+    const priceFormatter = new Intl.NumberFormat('ru-RU', {
+      style: 'currency', currency: 'RUB', maximumFractionDigits: 0
+    });
+    function formatPrice(value) {
+      return priceFormatter.format(Number(value) || 0);
+    }
+
+    // Дата: "Сегодня" / "Вчера" / "26 ноября 2026"
+    function formatDate(iso) {
+      const date = new Date(iso);
+      if (isNaN(date.getTime())) return '';
+      const startOfDay = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+      const diffDays = Math.round((startOfDay(new Date()) - startOfDay(date)) / 86400000);
+      if (diffDays === 0) return 'Сегодня';
+      if (diffDays === 1) return 'Вчера';
+      return new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' })
+        .format(date).replace(' г.', '');
+    }
+
+    function formatUpdatedAt(iso) {
+      const date = iso ? new Date(iso) : new Date();
+      if (isNaN(date.getTime())) return '—';
+      return new Intl.DateTimeFormat('ru-RU', {
+        day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit'
+      }).format(date);
+    }
+
+    // Подсветка совпадений поиска (безопасная: экранируем каждый кусок отдельно)
+    function highlight(text, query) {
+      const raw = String(text ?? '');
+      if (!query) return escapeHtml(raw);
+      const haystack = raw.toLowerCase();
+      const needle = query.toLowerCase();
+      let out = '', i = 0;
+      while (true) {
+        const idx = haystack.indexOf(needle, i);
+        if (idx === -1) { out += escapeHtml(raw.slice(i)); break; }
+        out += escapeHtml(raw.slice(i, idx));
+        out += '<mark>' + escapeHtml(raw.slice(idx, idx + needle.length)) + '</mark>';
+        i = idx + needle.length;
+      }
+      return out;
+    }
+
+    // SVG-заглушка, если картинка со Steam CDN не загрузилась
+    function makePlaceholder(title) {
+      const label = escapeHtml(String(title || 'SteamPulse').slice(0, 24));
+      const svg =
+        '<svg xmlns="http://www.w3.org/2000/svg" width="460" height="215" viewBox="0 0 460 215">' +
+          '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
+            '<stop offset="0" stop-color="#131B29"/><stop offset="1" stop-color="#0B1018"/>' +
+          '</linearGradient></defs>' +
+          '<rect width="460" height="215" fill="url(#g)"/>' +
+          '<circle cx="385" cy="25" r="95" fill="#3B82F6" opacity="0.14"/>' +
+          '<circle cx="55" cy="205" r="85" fill="#10B981" opacity="0.12"/>' +
+          '<text x="26" y="118" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700" fill="#E2E8F0">' + label + '</text>' +
+          '<text x="26" y="144" font-family="Inter,Arial,sans-serif" font-size="12" fill="#64748B">SteamPulse · обложка недоступна</text>' +
+        '</svg>';
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    }
+
+    // Глобальный обработчик ошибки загрузки картинки (вызывается из onerror)
+    window.__spImgError = function (img) {
+      img.onerror = null;
+      img.src = makePlaceholder(img.dataset.title);
+    };
+
+    const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+    /* ==========================================================
+       5. ЗАГРУЗКА ДАННЫХ: data.json → фолбэк на JS-массив
+       ========================================================== */
+
+    // Приводим любую запись к единому виду (значит, Python может слать минимум полей)
+    function normalizeItem(raw, index) {
+      const item = Object.assign({}, raw);
+
+      item.id    = String(item.id ?? 'item-' + index);
+      item.title = String(item.title ?? 'Без названия');
+      item.type  = ['deal', 'free', 'news'].includes(item.type)
+        ? item.type
+        : (item.excerpt ? 'news' : 'deal');
+
+      item.price     = Number(item.price) || 0;
+      item.old_price = Number(item.old_price) || 0;
+
+      // Скидку можно не передавать — посчитаем из цен
+      let discount = parseInt(item.discount, 10);
+      if (!Number.isFinite(discount)) {
+        discount = (item.old_price > 0 && item.old_price > item.price)
+          ? Math.round((1 - item.price / item.old_price) * 100)
+          : 0;
+      }
+      item.discount = Math.max(0, Math.min(100, discount));
+
+      item.popularity = Number(item.popularity) || 0;
+      item.date       = item.date || new Date().toISOString().slice(0, 10);
+      item.genre      = item.genre || '';
+      item.excerpt    = item.excerpt || '';
+      item.source     = item.source || 'Steam';
+
+      // Обложка и ссылка автоматически из app_id
+      item.image = item.image || (item.app_id
+        ? 'https://cdn.akamai.steamstatic.com/steam/apps/' + item.app_id + '/header.jpg'
+        : '');
+      item.url = item.url || (item.app_id
+        ? 'https://store.steampowered.com/app/' + item.app_id + '/'
+        : 'https://store.steampowered.com/');
+
+      if (item.type === 'free') item.price = 0;
+      return item;
+    }
+
+    async function loadData() {
+      const canFetch = location.protocol === 'http:' || location.protocol === 'https:';
+
+      if (canFetch) {
+        try {
+          const response = await fetch('data.json', { cache: 'no-store' });
+          if (!response.ok) throw new Error('HTTP ' + response.status);
+          const json = await response.json();
+          const items = Array.isArray(json) ? json : (Array.isArray(json.items) ? json.items : null);
+          if (!items || items.length === 0) throw new Error('в data.json пустой массив items');
+          return {
+            items: items,
+            source: 'data.json',
+            updatedAt: (json && json.updated_at) || null
+          };
+        } catch (error) {
+          console.warn('[SteamPulse] data.json недоступен (' + error.message + ') — использую встроенные демо-данные.');
+        }
+      } else {
+        console.info('[SteamPulse] Страница открыта как file:// — fetch заблокирован браузером, использую встроенный массив FALLBACK_DATA.');
+      }
+
+      return {
+        items: FALLBACK_DATA.items,
+        source: 'demo',
+        updatedAt: FALLBACK_DATA.updated_at
+      };
+    }
+
+    /* ==========================================================
+       6. ФИЛЬТРАЦИЯ, ПОИСК, СОРТИРОВКА
+       ========================================================== */
+
+    // Категория карточки для фильтров
+    function inCategory(item, category) {
+      if (category === 'all') return true;
+      if (category === 'news') return item.type === 'news';
+      if (item.type === 'news') return false;
+      const isFree = item.type === 'free' || item.price === 0;
+      if (category === 'free') return isFree;
+      if (category === 'deals') return !isFree && item.discount > 0;
+      return true;
+    }
+
+    function matchesQuery(item, query) {
+      if (!query) return true;
+      const haystack = [item.title, item.genre, item.excerpt, item.source]
+        .join(' ').toLowerCase();
+      // Поиск по всем словам запроса в любом порядке
+      return query.toLowerCase().split(/\s+/).filter(Boolean).every((word) => haystack.includes(word));
+    }
+
+    function sortItems(items, mode) {
+      const list = items.slice();
+      const time = (item) => new Date(item.date).getTime() || 0;
+      if (mode === 'discount') {
+        list.sort((a, b) => (b.discount - a.discount) || (b.popularity - a.popularity));
+      } else if (mode === 'new') {
+        list.sort((a, b) => (time(b) - time(a)) || (b.popularity - a.popularity));
+      } else {
+        list.sort((a, b) => (b.popularity - a.popularity) || (b.discount - a.discount));
+      }
+      return list;
+    }
+
+    function getVisibleItems() {
+      const filtered = state.items.filter((item) =>
+        inCategory(item, state.filter) && matchesQuery(item, state.query)
+      );
+      return sortItems(filtered, state.sort);
+    }
+
+    /* ==========================================================
+       7. ШАБЛОНЫ КАРТОЧЕК
+       ========================================================== */
+
+    const CARD_BASE = 'card-in group relative flex flex-col overflow-hidden rounded-2xl border border-white/5 bg-ink-850/80 shadow-card transition duration-300 hover:-translate-y-1 hover:border-neon-500/40 hover:shadow-glow';
+
+    // Общая часть с обложкой
+    function coverTemplate(item, badgeHtml, showPopularity) {
+      const src = item.image || makePlaceholder(item.title);
+      const popularity = showPopularity
+        ? '<span class="absolute right-3 top-3 flex items-center gap-1 rounded-lg border border-white/10 bg-ink-950/70 px-2 py-1 text-[11px] font-medium text-slate-300 backdrop-blur">' +
+            '<svg viewBox="0 0 24 24" class="h-3 w-3 text-orange-400" fill="currentColor"><path d="M12 2s1.5 3.2-1 5.5C8 10 7 11.7 7 14a5 5 0 0 0 10 0c0-2.4-1.2-3.6-1.2-3.6s-.4 1.6-1.6 1.6c0-2.6-2.2-4.2-2.2-10z"/></svg>' +
+            escapeHtml(item.popularity) +
+          '</span>'
+        : '';
+
+      return '' +
+        '<div class="relative aspect-[460/215] overflow-hidden bg-ink-800">' +
+          '<img src="' + escapeHtml(src) + '" alt="' + escapeHtml(item.title) + '" data-title="' + escapeHtml(item.title) + '"' +
+               ' loading="lazy" decoding="async" onerror="window.__spImgError(this)"' +
+               ' class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.06]" />' +
+          '<div class="absolute inset-0 bg-gradient-to-t from-ink-950/85 via-ink-950/10 to-transparent"></div>' +
+          badgeHtml + popularity +
+        '</div>';
+    }
+
+    // Карточка игры: скидка или бесплатная раздача
+    function gameCardTemplate(item, index) {
+      const isFree = item.type === 'free' || item.price === 0;
+
+      const badge = isFree
+        ? '<span class="absolute left-3 top-3 rounded-lg bg-gradient-to-br from-cyan-300 to-neon-500 px-2.5 py-1 font-display text-xs font-bold uppercase tracking-wide text-ink-950 shadow-[0_8px_22px_-8px_rgba(34,211,238,1)]">Free</span>'
+        : (item.discount > 0
+            ? '<span class="absolute left-3 top-3 rounded-lg bg-gradient-to-br from-emerald-400 to-emerald-600 px-2.5 py-1 font-display text-sm font-bold text-ink-950 shadow-[0_8px_22px_-8px_rgba(16,185,129,1)]">-' + item.discount + '%</span>'
+            : '');
+
+      const priceBlock = isFree
+        ? '<div>' +
+            '<div class="text-[11px] uppercase tracking-wider text-slate-500">Free to play</div>' +
+            '<div class="font-display text-lg font-bold text-cyan-300">Бесплатно</div>' +
+          '</div>'
+        : '<div>' +
+            (item.old_price > item.price
+              ? '<div class="text-xs text-slate-500 line-through">' + formatPrice(item.old_price) + '</div>'
+              : '<div class="text-xs text-transparent select-none">—</div>') +
+            '<div class="font-display text-lg font-bold ' + (item.discount > 0 ? 'text-emerald-300' : 'text-white') + '">' + formatPrice(item.price) + '</div>' +
+          '</div>';
+
+      return '' +
+        '<article class="' + CARD_BASE + '" style="animation-delay:' + Math.min(index, 12) * 40 + 'ms">' +
+          coverTemplate(item, badge, true) +
+          '<div class="flex flex-1 flex-col gap-4 p-4">' +
+            '<div>' +
+              '<h3 class="clamp-1 font-display text-base font-semibold text-white transition group-hover:text-neon-300" title="' + escapeHtml(item.title) + '">' +
+                highlight(item.title, state.query) +
+              '</h3>' +
+              '<p class="clamp-1 mt-1 text-xs text-slate-500">' + escapeHtml(item.genre || 'Игра Steam') + '</p>' +
+            '</div>' +
+            '<div class="mt-auto flex items-end justify-between gap-3">' +
+              priceBlock +
+              '<a href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer"' +
+                 ' class="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-neon-500/10 px-3 py-2 text-sm font-semibold text-neon-400 ring-1 ring-inset ring-neon-500/30 transition hover:bg-neon-500 hover:text-white hover:ring-neon-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neon-400">' +
+                'В Steam' +
+                '<svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>' +
+              '</a>' +
+            '</div>' +
+          '</div>' +
+        '</article>';
+    }
+
+    // Карточка новости
+    function newsCardTemplate(item, index) {
+      const badge = '<span class="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-lg bg-neon-500/90 px-2.5 py-1 text-xs font-semibold text-white shadow-[0_8px_22px_-8px_rgba(59,130,246,1)] backdrop-blur">' +
+          '<svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H5a1 1 0 0 1-1-z"/><path d="M7 9h7M7 13h7"/></svg>' +
+          'Новость' +
+        '</span>';
+
+      return '' +
+        '<article class="' + CARD_BASE + '" style="animation-delay:' + Math.min(index, 12) * 40 + 'ms">' +
+          coverTemplate(item, badge, false) +
+          '<div class="flex flex-1 flex-col gap-2 p-4">' +
+            '<h3 class="clamp-2 font-display text-base font-semibold leading-snug text-white transition group-hover:text-neon-300">' +
+              highlight(item.title, state.query) +
+            '</h3>' +
+            '<p class="clamp-2 text-sm leading-relaxed text-slate-400">' + highlight(item.excerpt, state.query) + '</p>' +
+            '<div class="mt-auto flex items-center justify-between gap-3 pt-3">' +
+              '<div class="flex min-w-0 items-center gap-2 text-xs text-slate-500">' +
+                '<time datetime="' + escapeHtml(item.date) + '">' + escapeHtml(formatDate(item.date)) + '</time>' +
+                '<span class="h-1 w-1 shrink-0 rounded-full bg-slate-600"></span>' +
+                '<span class="clamp-1">' + escapeHtml(item.source) + '</span>' +
+              '</div>' +
+              '<a href="' + escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer"' +
+                 ' class="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-neon-400 transition hover:text-neon-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neon-400 rounded-lg">' +
+                'Читать' +
+                '<svg viewBox="0 0 24 24" class="h-3.5 w-3.5 transition group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>' +
+              '</a>' +
+            '</div>' +
+          '</div>' +
+        '</article>';
+    }
+
+    function cardTemplate(item, index) {
+      return item.type === 'news' ? newsCardTemplate(item, index) : gameCardTemplate(item, index);
+    }
+
+    // Скелетоны на время загрузки
+    function renderSkeletons(count) {
+      skeleton.innerHTML = Array.from({ length: count }).map(function () {
+        return '' +
+          '<div class="skeleton overflow-hidden rounded-2xl border border-white/5 bg-ink-850/60">' +
+            '<div class="aspect-[460/215] bg-white/5"></div>' +
+            '<div class="space-y-3 p-4">' +
+              '<div class="h-4 w-3/4 rounded bg-white/5"></div>' +
+              '<div class="h-3 w-1/2 rounded bg-white/5"></div>' +
+              '<div class="flex items-center justify-between pt-2">' +
+                '<div class="h-6 w-20 rounded bg-white/5"></div>' +
+                '<div class="h-8 w-24 rounded-xl bg-white/5"></div>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+      }).join('');
+    }
+
+    /* ==========================================================
+       8. РЕНДЕР
+       ========================================================== */
+    function render() {
+      const visible = getVisibleItems();
+
+      // Сетка / пустое состояние
+      grid.innerHTML = visible.map(cardTemplate).join('');
+      grid.classList.toggle('hidden', visible.length === 0);
+      grid.classList.toggle('grid', visible.length > 0);
+      emptyState.classList.toggle('hidden', visible.length > 0);
+      emptyState.classList.toggle('flex', visible.length === 0);
+
+      if (visible.length === 0) {
+        emptyText.textContent = state.query
+          ? 'По запросу «' + state.query + '» ничего нет. Попробуй другое название или сбрось фильтры.'
+          : 'В этой категории пока пусто. Выбери другую категорию.';
+      }
+
+      // Счётчик результатов
+      counter.innerHTML = 'Показано <span class="font-semibold text-white">' + visible.length +
+        '</span> из ' + state.items.length;
+
+      // Кнопка сброса фильтров
+      const hasFilters = state.query !== '' || state.filter !== 'all';
+      resetBtn.classList.toggle('hidden', !hasFilters);
+      resetBtn.classList.toggle('inline-flex', hasFilters);
+
+      // Активное состояние кнопок фильтра
+      filterButtons.forEach(function (btn) {
+        btn.setAttribute('aria-pressed', String(btn.dataset.filter === state.filter));
+      });
+    }
+
+    // Статистика + счётчики в кнопках фильтра + индикатор источника
+    function renderMeta() {
+      const deals = state.items.filter(function (i) { return inCategory(i, 'deals'); });
+      const free  = state.items.filter(function (i) { return inCategory(i, 'free'); });
+      const news  = state.items.filter(function (i) { return inCategory(i, 'news'); });
+      const maxDiscount = deals.reduce(function (max, i) { return Math.max(max, i.discount); }, 0);
+
+      $('#stat-deals').textContent   = deals.length;
+      $('#stat-max').textContent     = maxDiscount ? '-' + maxDiscount + '%' : '—';
+      $('#stat-free').textContent    = free.length;
+      $('#stat-updated').textContent = formatUpdatedAt(state.updatedAt);
+
+      const counts = { all: state.items.length, deals: deals.length, news: news.length, free: free.length };
+      Object.keys(counts).forEach(function (key) {
+        const el = document.querySelector('[data-count="' + key + '"]');
+        if (el) el.textContent = counts[key];
+      });
+
+      const isJson = state.source === 'data.json';
+      $('#source-dot').className = 'h-2 w-2 rounded-full ' + (isJson ? 'bg-emerald-400' : 'bg-amber-400');
+      $('#source-text').textContent = isJson ? 'data.json' : 'демо-данные (JS)';
+      $('#source-pill').title = isJson
+        ? 'Данные загружены из внешнего файла data.json'
+        : 'data.json недоступен — показаны встроенные тестовые данные';
+    }
+
+    /* ==========================================================
+       9. ОБРАБОТЧИКИ СОБЫТИЙ
+       ========================================================== */
+
+    // Поиск в реальном времени
+    searchInput.addEventListener('input', function (event) {
+      state.query = event.target.value.trim();
+      clearBtn.classList.toggle('hidden', state.query === '');
+      render();
+    });
+
+    // Очистка поиска
+    clearBtn.addEventListener('click', function () {
+      searchInput.value = '';
+      state.query = '';
+      clearBtn.classList.add('hidden');
+      searchInput.focus();
+      render();
+    });
+
+    // Фильтры по категориям
+    filterButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        state.filter = btn.dataset.filter;
+        render();
+      });
+    });
+
+    // Сортировка
+    sortSelect.addEventListener('change', function (event) {
+      state.sort = event.target.value;
+      render();
+    });
+
+    // Сброс фильтров (две кнопки: в тулбаре и в пустом состоянии)
+    function resetFilters() {
+      state.filter = 'all';
+      state.query = '';
+      searchInput.value = '';
+      clearBtn.classList.add('hidden');
+      render();
+    }
+    resetBtn.addEventListener('click', resetFilters);
+    emptyResetBtn.addEventListener('click', resetFilters);
+
+    // Горячие клавиши: "/" — фокус на поиск, Esc — очистить
+    document.addEventListener('keydown', function (event) {
+      const tag = (event.target.tagName || '').toLowerCase();
+      const isTyping = tag === 'input' || tag === 'textarea' || tag === 'select';
+
+      if (event.key === '/' && !isTyping) {
+        event.preventDefault();
+        searchInput.focus();
+      }
+      if (event.key === 'Escape' && document.activeElement === searchInput) {
+        searchInput.value = '';
+        state.query = '';
+        clearBtn.classList.add('hidden');
+        render();
+      }
+    });
+
+    /* ==========================================================
+       10. СТАРТ
+       ========================================================== */
+    async function init() {
+      renderSkeletons(8);
+
+      // Минимальная задержка — чтобы скелетон не «моргал» на мгновенном ответе
+      const [data] = await Promise.all([loadData(), delay(350)]);
+
+      state.items     = data.items.map(normalizeItem);
+      state.source    = data.source;
+      state.updatedAt = data.updatedAt;
+
+      skeleton.classList.add('hidden');
+      renderMeta();
+      render();
+    }
+
+    init();
+  })();
+  </script>
+</body>
+</html>

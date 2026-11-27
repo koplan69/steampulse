@@ -1,0 +1,141 @@
+{
+  "updated_at": "27.11, 17:00",
+  "items": [
+    {
+      "type": "deal",
+      "title": "Detroit: Become Human",
+      "app_id": 1222140,
+      "old_price": 2999,
+      "price": 299,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Atomic Heart",
+      "app_id": 668580,
+      "old_price": 2499,
+      "price": 499,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Warhammer 40,000: Space Marine 2",
+      "app_id": 2183900,
+      "old_price": 3199,
+      "price": 799,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "ARC Raiders",
+      "app_id": 1808500,
+      "old_price": 3220,
+      "price": 1610,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "DARK SOULS™: REMASTERED",
+      "app_id": 570940,
+      "old_price": 2399,
+      "price": 1199,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Baldur's Gate 3",
+      "app_id": 1086940,
+      "old_price": 1999,
+      "price": 1399,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Cuphead",
+      "app_id": 268910,
+      "old_price": 419,
+      "price": 293,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Crimson Desert Enhanced",
+      "app_id": 3321460,
+      "old_price": 4299,
+      "price": 3439,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "No Asteroids",
+      "app_id": 5527800,
+      "old_price": 360,
+      "price": 288,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Counter-Strike 2",
+      "app_id": 730,
+      "old_price": 0,
+      "price": 0,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Dota 2",
+      "app_id": 570,
+      "old_price": 0,
+      "price": 0,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Apex Legends™",
+      "app_id": 1172470,
+      "old_price": 0,
+      "price": 0,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Warframe",
+      "app_id": 230410,
+      "old_price": 0,
+      "price": 0,
+      "date": "27 нояб. 2026"
+    },
+    {
+      "type": "news",
+      "title": "Competitive Integrity Update: Modified PlayStation 4 Consoles",
+      "excerpt": "We have confirmed the use of modified PlayStation 4 consoles to gain an unfair advantage in Apex Legends. Our Anti-Cheat team has implemented dedicated detection measures to identify players using the...",
+      "date": "27 нояб. 2026",
+      "app_id": 1172470,
+      "url": "https://store.steampowered.com/news/app/1172470/view/1850460852987287"
+    },
+    {
+      "type": "news",
+      "title": "Sevagoth Prime and Hydroid Prime Enter Prime Resurgence",
+      "excerpt": "Sevagoth Prime and Hydroid Prime, along with their signature Prime Weapons and Prime Accessories, are available together for the ...",
+      "date": "27 нояб. 2026",
+      "app_id": 230410,
+      "url": "https://store.steampowered.com/news/app/230410/view/1850460852986903"
+    },
+    {
+      "type": "news",
+      "title": "7.42a Gameplay Patch",
+      "excerpt": "Patch 7.42a is out now and you can check out the patch notes here. In addition, we've recently addressed the following issues: Fixed a server crash related to the Tormentor dying Fixed a crash that so...",
+      "date": "25 нояб. 2026",
+      "app_id": 570,
+      "url": "https://store.steampowered.com/news/app/570/view/1850460852979142"
+    },
+    {
+      "type": "news",
+      "title": "Counter-Strike 2 Update",
+      "excerpt": "CobblestoneFixed a spot in princess tower where the bomb could be thrown out of reachFixed some bad wall bang locationsFixes for smoother player movement throughout the levelFixed some bad boosts and...",
+      "date": "24 нояб. 2026",
+      "app_id": 730,
+      "url": "https://store.steampowered.com/news/app/730/view/1849827110444052"
+    }
+  ]
+}

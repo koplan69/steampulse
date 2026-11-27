@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.11, 17:00",
+  "updated_at": "27.11, 16:19",
   "items": [
     {
       "type": "deal",
@@ -35,10 +35,10 @@
     },
     {
       "type": "deal",
-      "title": "DARK SOULS™: REMASTERED",
-      "app_id": 570940,
-      "old_price": 2399,
-      "price": 1199,
+      "title": "Stray",
+      "app_id": 1332010,
+      "old_price": 1269,
+      "price": 634,
       "date": "27 нояб. 2026"
     },
     {
@@ -109,7 +109,7 @@
       "type": "news",
       "title": "Competitive Integrity Update: Modified PlayStation 4 Consoles",
       "excerpt": "We have confirmed the use of modified PlayStation 4 consoles to gain an unfair advantage in Apex Legends. Our Anti-Cheat team has implemented dedicated detection measures to identify players using the...",
-      "date": "27 нояб. 2026",
+      "date": "26 нояб. 2026",
       "app_id": 1172470,
       "url": "https://store.steampowered.com/news/app/1172470/view/1850460852987287"
     },
@@ -117,7 +117,7 @@
       "type": "news",
       "title": "Sevagoth Prime and Hydroid Prime Enter Prime Resurgence",
       "excerpt": "Sevagoth Prime and Hydroid Prime, along with their signature Prime Weapons and Prime Accessories, are available together for the ...",
-      "date": "27 нояб. 2026",
+      "date": "26 нояб. 2026",
       "app_id": 230410,
       "url": "https://store.steampowered.com/news/app/230410/view/1850460852986903"
     },
@@ -125,7 +125,7 @@
       "type": "news",
       "title": "7.42a Gameplay Patch",
       "excerpt": "Patch 7.42a is out now and you can check out the patch notes here. In addition, we've recently addressed the following issues: Fixed a server crash related to the Tormentor dying Fixed a crash that so...",
-      "date": "25 нояб. 2026",
+      "date": "24 нояб. 2026",
       "app_id": 570,
       "url": "https://store.steampowered.com/news/app/570/view/1850460852979142"
     },
@@ -133,7 +133,7 @@
       "type": "news",
       "title": "Counter-Strike 2 Update",
       "excerpt": "CobblestoneFixed a spot in princess tower where the bomb could be thrown out of reachFixed some bad wall bang locationsFixes for smoother player movement throughout the levelFixed some bad boosts and...",
-      "date": "24 нояб. 2026",
+      "date": "23 нояб. 2026",
       "app_id": 730,
       "url": "https://store.steampowered.com/news/app/730/view/1849827110444052"
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "28.11, 15:01",
+  "updated_at": "28.11, 23:21",
   "items": [
     {
       "type": "deal",
@@ -27,14 +27,6 @@
     },
     {
       "type": "deal",
-      "title": "DEATH STRANDING DIRECTOR'S CUT",
-      "app_id": 1850570,
-      "old_price": 3299,
-      "price": 824,
-      "date": "28 нояб. 2026"
-    },
-    {
-      "type": "deal",
       "title": "ARC Raiders",
       "app_id": 1808500,
       "old_price": 3220,
@@ -55,6 +47,14 @@
       "app_id": 1086940,
       "old_price": 1999,
       "price": 1399,
+      "date": "28 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Clive Barker's Hellraiser: Revival",
+      "app_id": 1551980,
+      "old_price": 2399,
+      "price": 1799,
       "date": "28 нояб. 2026"
     },
     {
@@ -115,11 +115,11 @@
     },
     {
       "type": "news",
-      "title": "Релиз Warframe: Tau состоится 9 декабря - авторы сравнили апдейт с полноценным сиквелом",
-      "excerpt": "Студия Digital Extremes провела трансляцию Devstream 199, на которой раскрыла точную дату релиза масштабного обновления Warframe: Tau — выход состоится 9 декабря 2026 года. По словам креативного дирек...",
+      "title": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
+      "excerpt": "Warframe continues to be a game that whenever I hear it's getting a new anything I just think, \"wow, that thing's still going!\" Not in a \"why would anyone play this\" kind of way, in a just simply bein...",
       "date": "28 нояб. 2026",
       "app_id": 230410,
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852992239"
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1850460852993746"
     },
     {
       "type": "news",

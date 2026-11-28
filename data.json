@@ -1,5 +1,5 @@
 {
-  "updated_at": "27.11, 16:19",
+  "updated_at": "28.11, 01:04",
   "items": [
     {
       "type": "deal",
@@ -7,7 +7,7 @@
       "app_id": 1222140,
       "old_price": 2999,
       "price": 299,
-      "date": "27 нояб. 2026"
+      "date": "28 нояб. 2026"
     },
     {
       "type": "deal",
@@ -15,7 +15,7 @@
       "app_id": 668580,
       "old_price": 2499,
       "price": 499,
-      "date": "27 нояб. 2026"
+      "date": "28 нояб. 2026"
     },
     {
       "type": "deal",
@@ -23,7 +23,7 @@
       "app_id": 2183900,
       "old_price": 3199,
       "price": 799,
-      "date": "27 нояб. 2026"
+      "date": "28 нояб. 2026"
     },
     {
       "type": "deal",
@@ -31,7 +31,7 @@
       "app_id": 1808500,
       "old_price": 3220,
       "price": 1610,
-      "date": "27 нояб. 2026"
+      "date": "28 нояб. 2026"
     },
     {
       "type": "deal",
@@ -39,7 +39,7 @@
       "app_id": 1332010,
       "old_price": 1269,
       "price": 634,
-      "date": "27 нояб. 2026"
+      "date": "28 нояб. 2026"
     },
     {
       "type": "deal",
@@ -47,23 +47,15 @@
       "app_id": 1086940,
       "old_price": 1999,
       "price": 1399,
-      "date": "27 нояб. 2026"
+      "date": "28 нояб. 2026"
     },
     {
       "type": "deal",
-      "title": "Cuphead",
-      "app_id": 268910,
-      "old_price": 419,
-      "price": 293,
-      "date": "27 нояб. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Crimson Desert Enhanced",
-      "app_id": 3321460,
-      "old_price": 4299,
-      "price": 3439,
-      "date": "27 нояб. 2026"
+      "title": "Clive Barker's Hellraiser: Revival",
+      "app_id": 1551980,
+      "old_price": 2399,
+      "price": 1799,
+      "date": "28 нояб. 2026"
     },
     {
       "type": "deal",
@@ -71,7 +63,23 @@
       "app_id": 5527800,
       "old_price": 360,
       "price": 288,
-      "date": "27 нояб. 2026"
+      "date": "28 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Crimson Desert Enhanced",
+      "app_id": 3321460,
+      "old_price": 4299,
+      "price": 3439,
+      "date": "28 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Am I Nima",
+      "app_id": 3224600,
+      "old_price": 800,
+      "price": 720,
+      "date": "28 нояб. 2026"
     },
     {
       "type": "deal",
@@ -79,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "27 нояб. 2026"
+      "date": "28 нояб. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "27 нояб. 2026"
+      "date": "28 нояб. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "27 нояб. 2026"
+      "date": "28 нояб. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +111,15 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "27 нояб. 2026"
+      "date": "28 нояб. 2026"
+    },
+    {
+      "type": "news",
+      "title": "Warframe: Tau Available December 9",
+      "excerpt": "A new era of Warframe begins December 9! After 13 years of exploring the Origin System, it’s time to venture into an entirely new star chart when Warframe: Tau launches on all platforms! Explore the m...",
+      "date": "27 нояб. 2026",
+      "app_id": 230410,
+      "url": "https://store.steampowered.com/news/app/230410/view/1850460852991326"
     },
     {
       "type": "news",
@@ -112,14 +128,6 @@
       "date": "26 нояб. 2026",
       "app_id": 1172470,
       "url": "https://store.steampowered.com/news/app/1172470/view/1850460852987287"
-    },
-    {
-      "type": "news",
-      "title": "Sevagoth Prime and Hydroid Prime Enter Prime Resurgence",
-      "excerpt": "Sevagoth Prime and Hydroid Prime, along with their signature Prime Weapons and Prime Accessories, are available together for the ...",
-      "date": "26 нояб. 2026",
-      "app_id": 230410,
-      "url": "https://store.steampowered.com/news/app/230410/view/1850460852986903"
     },
     {
       "type": "news",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11, 05:35",
+  "updated_at": "29.11, 15:02",
   "items": [
     {
       "type": "deal",
@@ -43,6 +43,14 @@
     },
     {
       "type": "deal",
+      "title": "Garry's Mod",
+      "app_id": 4000,
+      "old_price": 750,
+      "price": 375,
+      "date": "29 нояб. 2026"
+    },
+    {
+      "type": "deal",
       "title": "Baldur's Gate 3",
       "app_id": 1086940,
       "old_price": 1999,
@@ -63,22 +71,6 @@
       "app_id": 3321460,
       "old_price": 4299,
       "price": 3439,
-      "date": "29 нояб. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "RimWorld",
-      "app_id": 294100,
-      "old_price": 1099,
-      "price": 879,
-      "date": "29 нояб. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Am I Nima",
-      "app_id": 3224600,
-      "old_price": 800,
-      "price": 720,
       "date": "29 нояб. 2026"
     },
     {

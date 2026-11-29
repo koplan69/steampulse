@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11, 15:02",
+  "updated_at": "29.11, 23:41",
   "items": [
     {
       "type": "deal",
@@ -43,10 +43,10 @@
     },
     {
       "type": "deal",
-      "title": "Garry's Mod",
-      "app_id": 4000,
-      "old_price": 750,
-      "price": 375,
+      "title": "Ready or Not",
+      "app_id": 1144200,
+      "old_price": 2240,
+      "price": 1120,
       "date": "29 нояб. 2026"
     },
     {
@@ -59,6 +59,14 @@
     },
     {
       "type": "deal",
+      "title": "Crimson Desert Enhanced",
+      "app_id": 3321460,
+      "old_price": 4299,
+      "price": 3439,
+      "date": "29 нояб. 2026"
+    },
+    {
+      "type": "deal",
       "title": "No Asteroids",
       "app_id": 5527800,
       "old_price": 360,
@@ -67,10 +75,10 @@
     },
     {
       "type": "deal",
-      "title": "Crimson Desert Enhanced",
-      "app_id": 3321460,
-      "old_price": 4299,
-      "price": 3439,
+      "title": "Am I Nima",
+      "app_id": 3224600,
+      "old_price": 800,
+      "price": 720,
       "date": "29 нояб. 2026"
     },
     {

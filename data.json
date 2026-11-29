@@ -1,5 +1,5 @@
 {
-  "updated_at": "28.11, 23:21",
+  "updated_at": "29.11, 05:35",
   "items": [
     {
       "type": "deal",
@@ -7,7 +7,7 @@
       "app_id": 1222140,
       "old_price": 2999,
       "price": 299,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
     },
     {
       "type": "deal",
@@ -15,7 +15,7 @@
       "app_id": 668580,
       "old_price": 2499,
       "price": 499,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
     },
     {
       "type": "deal",
@@ -23,7 +23,7 @@
       "app_id": 2183900,
       "old_price": 3199,
       "price": 799,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
     },
     {
       "type": "deal",
@@ -31,7 +31,7 @@
       "app_id": 1808500,
       "old_price": 3220,
       "price": 1610,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
     },
     {
       "type": "deal",
@@ -39,7 +39,7 @@
       "app_id": 1332010,
       "old_price": 1269,
       "price": 634,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
     },
     {
       "type": "deal",
@@ -47,15 +47,7 @@
       "app_id": 1086940,
       "old_price": 1999,
       "price": 1399,
-      "date": "28 нояб. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Clive Barker's Hellraiser: Revival",
-      "app_id": 1551980,
-      "old_price": 2399,
-      "price": 1799,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
     },
     {
       "type": "deal",
@@ -63,7 +55,7 @@
       "app_id": 5527800,
       "old_price": 360,
       "price": 288,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
     },
     {
       "type": "deal",
@@ -71,7 +63,15 @@
       "app_id": 3321460,
       "old_price": 4299,
       "price": 3439,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "RimWorld",
+      "app_id": 294100,
+      "old_price": 1099,
+      "price": 879,
+      "date": "29 нояб. 2026"
     },
     {
       "type": "deal",
@@ -79,7 +79,7 @@
       "app_id": 3224600,
       "old_price": 800,
       "price": 720,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
     },
     {
       "type": "deal",
@@ -111,7 +111,7 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "28 нояб. 2026"
+      "date": "29 нояб. 2026"
     },
     {
       "type": "news",

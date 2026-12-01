@@ -1,21 +1,13 @@
 {
-  "updated_at": "30.11, 06:08",
+  "updated_at": "01.12, 01:01",
   "items": [
-    {
-      "type": "deal",
-      "title": "Detroit: Become Human",
-      "app_id": 1222140,
-      "old_price": 2999,
-      "price": 299,
-      "date": "30 нояб. 2026"
-    },
     {
       "type": "deal",
       "title": "Atomic Heart",
       "app_id": 668580,
       "old_price": 2499,
       "price": 499,
-      "date": "30 нояб. 2026"
+      "date": "1 дек. 2026"
     },
     {
       "type": "deal",
@@ -23,7 +15,23 @@
       "app_id": 2183900,
       "old_price": 3199,
       "price": 799,
-      "date": "30 нояб. 2026"
+      "date": "1 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "DEATH STRANDING DIRECTOR'S CUT",
+      "app_id": 1850570,
+      "old_price": 3299,
+      "price": 824,
+      "date": "1 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "The Spell Brigade",
+      "app_id": 2904000,
+      "old_price": 490,
+      "price": 220,
+      "date": "1 дек. 2026"
     },
     {
       "type": "deal",
@@ -31,7 +39,7 @@
       "app_id": 1808500,
       "old_price": 3220,
       "price": 1610,
-      "date": "30 нояб. 2026"
+      "date": "1 дек. 2026"
     },
     {
       "type": "deal",
@@ -39,31 +47,15 @@
       "app_id": 1332010,
       "old_price": 1269,
       "price": 634,
-      "date": "30 нояб. 2026"
+      "date": "1 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Ready or Not",
-      "app_id": 1144200,
-      "old_price": 2240,
-      "price": 1120,
-      "date": "30 нояб. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Baldur's Gate 3",
-      "app_id": 1086940,
-      "old_price": 1999,
-      "price": 1399,
-      "date": "30 нояб. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Crimson Desert Enhanced",
-      "app_id": 3321460,
-      "old_price": 4299,
-      "price": 3439,
-      "date": "30 нояб. 2026"
+      "title": "Garry's Mod",
+      "app_id": 4000,
+      "old_price": 750,
+      "price": 375,
+      "date": "1 дек. 2026"
     },
     {
       "type": "deal",
@@ -71,7 +63,7 @@
       "app_id": 5527800,
       "old_price": 360,
       "price": 288,
-      "date": "30 нояб. 2026"
+      "date": "1 дек. 2026"
     },
     {
       "type": "deal",
@@ -79,7 +71,7 @@
       "app_id": 3224600,
       "old_price": 800,
       "price": 720,
-      "date": "30 нояб. 2026"
+      "date": "1 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +79,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "30 нояб. 2026"
+      "date": "1 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +87,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "30 нояб. 2026"
+      "date": "1 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +95,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "30 нояб. 2026"
+      "date": "1 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,15 +103,15 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "30 нояб. 2026"
+      "date": "1 дек. 2026"
     },
     {
       "type": "news",
-      "title": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
-      "excerpt": "Warframe continues to be a game that whenever I hear it's getting a new anything I just think, \"wow, that thing's still going!\" Not in a \"why would anyone play this\" kind of way, in a just simply bein...",
-      "date": "28 нояб. 2026",
+      "title": "Devstream 199 Overview",
+      "excerpt": "Warframe: Tau is coming December 9, and we had plenty to show during our final Devstream of 2026. The team went further into Fornax and Perita than ever before, offering a closer look at its hubs and ...",
+      "date": "30 нояб. 2026",
       "app_id": 230410,
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1850460852993746"
+      "url": "https://store.steampowered.com/news/app/230410/view/1850460853000739"
     },
     {
       "type": "news",

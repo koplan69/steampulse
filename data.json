@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.12, 01:01",
+  "updated_at": "02.12, 01:11",
   "items": [
     {
       "type": "deal",
@@ -7,7 +7,7 @@
       "app_id": 668580,
       "old_price": 2499,
       "price": 499,
-      "date": "1 дек. 2026"
+      "date": "2 дек. 2026"
     },
     {
       "type": "deal",
@@ -15,7 +15,7 @@
       "app_id": 2183900,
       "old_price": 3199,
       "price": 799,
-      "date": "1 дек. 2026"
+      "date": "2 дек. 2026"
     },
     {
       "type": "deal",
@@ -23,7 +23,7 @@
       "app_id": 1850570,
       "old_price": 3299,
       "price": 824,
-      "date": "1 дек. 2026"
+      "date": "2 дек. 2026"
     },
     {
       "type": "deal",
@@ -31,7 +31,7 @@
       "app_id": 2904000,
       "old_price": 490,
       "price": 220,
-      "date": "1 дек. 2026"
+      "date": "2 дек. 2026"
     },
     {
       "type": "deal",
@@ -39,15 +39,7 @@
       "app_id": 1808500,
       "old_price": 3220,
       "price": 1610,
-      "date": "1 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Stray",
-      "app_id": 1332010,
-      "old_price": 1269,
-      "price": 634,
-      "date": "1 дек. 2026"
+      "date": "2 дек. 2026"
     },
     {
       "type": "deal",
@@ -55,7 +47,7 @@
       "app_id": 4000,
       "old_price": 750,
       "price": 375,
-      "date": "1 дек. 2026"
+      "date": "2 дек. 2026"
     },
     {
       "type": "deal",
@@ -63,15 +55,31 @@
       "app_id": 5527800,
       "old_price": 360,
       "price": 288,
-      "date": "1 дек. 2026"
+      "date": "2 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Am I Nima",
-      "app_id": 3224600,
-      "old_price": 800,
-      "price": 720,
-      "date": "1 дек. 2026"
+      "title": "Dead as Disco",
+      "app_id": 3404260,
+      "old_price": 1050,
+      "price": 840,
+      "date": "2 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "SCRAPSCRAP",
+      "app_id": 5279840,
+      "old_price": 360,
+      "price": 288,
+      "date": "2 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Hela: of Mice & Magic",
+      "app_id": 3161310,
+      "old_price": 1400,
+      "price": 1190,
+      "date": "2 дек. 2026"
     },
     {
       "type": "deal",
@@ -79,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "1 дек. 2026"
+      "date": "2 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "1 дек. 2026"
+      "date": "2 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "1 дек. 2026"
+      "date": "2 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,23 +111,23 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "1 дек. 2026"
+      "date": "2 дек. 2026"
     },
     {
       "type": "news",
-      "title": "Devstream 199 Overview",
-      "excerpt": "Warframe: Tau is coming December 9, and we had plenty to show during our final Devstream of 2026. The team went further into Fornax and Perita than ever before, offering a closer look at its hubs and ...",
-      "date": "30 нояб. 2026",
+      "title": "Tennobaum 2026",
+      "excerpt": "Share some holiday cheer with your fellow Tenno and their Companions! Join the Companion Calendar Contest and support the Humane...",
+      "date": "1 дек. 2026",
       "app_id": 230410,
-      "url": "https://store.steampowered.com/news/app/230410/view/1850460853000739"
+      "url": "https://store.steampowered.com/news/app/230410/view/1850460853004828"
     },
     {
       "type": "news",
-      "title": "Competitive Integrity Update: Modified PlayStation 4 Consoles",
-      "excerpt": "We have confirmed the use of modified PlayStation 4 consoles to gain an unfair advantage in Apex Legends. Our Anti-Cheat team has implemented dedicated detection measures to identify players using the...",
-      "date": "26 нояб. 2026",
+      "title": "Upcoming Matchmaking Test - 12/01/2026",
+      "excerpt": "📋TESTING:Our upcoming matchmaking test will merge regions for Wildcard and Mixtape matches for players in Brazil (into US Central) and Australia (into Southeast Asia). The goal for these tests is to r...",
+      "date": "1 дек. 2026",
       "app_id": 1172470,
-      "url": "https://store.steampowered.com/news/app/1172470/view/1850460852987287"
+      "url": "https://store.steampowered.com/news/app/1172470/view/1850460853004646"
     },
     {
       "type": "news",

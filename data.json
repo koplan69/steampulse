@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12, 01:11",
+  "updated_at": "03.12, 06:13",
   "items": [
     {
       "type": "deal",
@@ -7,7 +7,7 @@
       "app_id": 668580,
       "old_price": 2499,
       "price": 499,
-      "date": "2 дек. 2026"
+      "date": "3 дек. 2026"
     },
     {
       "type": "deal",
@@ -15,7 +15,7 @@
       "app_id": 2183900,
       "old_price": 3199,
       "price": 799,
-      "date": "2 дек. 2026"
+      "date": "3 дек. 2026"
     },
     {
       "type": "deal",
@@ -23,15 +23,7 @@
       "app_id": 1850570,
       "old_price": 3299,
       "price": 824,
-      "date": "2 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "The Spell Brigade",
-      "app_id": 2904000,
-      "old_price": 490,
-      "price": 220,
-      "date": "2 дек. 2026"
+      "date": "3 дек. 2026"
     },
     {
       "type": "deal",
@@ -39,31 +31,23 @@
       "app_id": 1808500,
       "old_price": 3220,
       "price": 1610,
-      "date": "2 дек. 2026"
+      "date": "3 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Garry's Mod",
-      "app_id": 4000,
-      "old_price": 750,
-      "price": 375,
-      "date": "2 дек. 2026"
+      "title": "Barotrauma",
+      "app_id": 602960,
+      "old_price": 1499,
+      "price": 749,
+      "date": "3 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "No Asteroids",
-      "app_id": 5527800,
-      "old_price": 360,
-      "price": 288,
-      "date": "2 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Dead as Disco",
-      "app_id": 3404260,
-      "old_price": 1050,
-      "price": 840,
-      "date": "2 дек. 2026"
+      "title": "Phasmophobia",
+      "app_id": 739630,
+      "old_price": 849,
+      "price": 594,
+      "date": "3 дек. 2026"
     },
     {
       "type": "deal",
@@ -71,7 +55,7 @@
       "app_id": 5279840,
       "old_price": 360,
       "price": 288,
-      "date": "2 дек. 2026"
+      "date": "3 дек. 2026"
     },
     {
       "type": "deal",
@@ -79,7 +63,23 @@
       "app_id": 3161310,
       "old_price": 1400,
       "price": 1190,
-      "date": "2 дек. 2026"
+      "date": "3 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Blind Descent",
+      "app_id": 1209970,
+      "old_price": 699,
+      "price": 629,
+      "date": "3 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Am I Nima",
+      "app_id": 3224600,
+      "old_price": 800,
+      "price": 720,
+      "date": "3 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "2 дек. 2026"
+      "date": "3 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "2 дек. 2026"
+      "date": "3 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "2 дек. 2026"
+      "date": "3 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,7 +111,15 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "2 дек. 2026"
+      "date": "3 дек. 2026"
+    },
+    {
+      "type": "news",
+      "title": "The Dark Carnival Returns: Cosmic Chaos is Here",
+      "excerpt": "/3703047/22899be7a400f1b3da2bf9b0f267e93a4566c922.png You've all waited patiently -- most of you, anyway, not you, yes you, we see you, stop fidgeting -- and now you can finally ...",
+      "date": "3 дек. 2026",
+      "app_id": 570,
+      "url": "https://store.steampowered.com/news/app/570/view/1851095567570780"
     },
     {
       "type": "news",
@@ -128,14 +136,6 @@
       "date": "1 дек. 2026",
       "app_id": 1172470,
       "url": "https://store.steampowered.com/news/app/1172470/view/1850460853004646"
-    },
-    {
-      "type": "news",
-      "title": "7.42a Gameplay Patch",
-      "excerpt": "Patch 7.42a is out now and you can check out the patch notes here. In addition, we've recently addressed the following issues: Fixed a server crash related to the Tormentor dying Fixed a crash that so...",
-      "date": "24 нояб. 2026",
-      "app_id": 570,
-      "url": "https://store.steampowered.com/news/app/570/view/1850460852979142"
     },
     {
       "type": "news",

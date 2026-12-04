@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12, 06:13",
+  "updated_at": "04.12, 07:30",
   "items": [
     {
       "type": "deal",
@@ -7,7 +7,7 @@
       "app_id": 668580,
       "old_price": 2499,
       "price": 499,
-      "date": "3 дек. 2026"
+      "date": "4 дек. 2026"
     },
     {
       "type": "deal",
@@ -15,39 +15,39 @@
       "app_id": 2183900,
       "old_price": 3199,
       "price": 799,
-      "date": "3 дек. 2026"
+      "date": "4 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "DEATH STRANDING DIRECTOR'S CUT",
-      "app_id": 1850570,
-      "old_price": 3299,
-      "price": 824,
-      "date": "3 дек. 2026"
+      "title": "DayZ",
+      "app_id": 221100,
+      "old_price": 2790,
+      "price": 1255,
+      "date": "4 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "ARC Raiders",
-      "app_id": 1808500,
-      "old_price": 3220,
-      "price": 1610,
-      "date": "3 дек. 2026"
+      "title": "Satisfactory",
+      "app_id": 526870,
+      "old_price": 1300,
+      "price": 910,
+      "date": "4 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Barotrauma",
-      "app_id": 602960,
-      "old_price": 1499,
-      "price": 749,
-      "date": "3 дек. 2026"
+      "title": "Palworld",
+      "app_id": 1623730,
+      "old_price": 1100,
+      "price": 770,
+      "date": "4 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Phasmophobia",
-      "app_id": 739630,
-      "old_price": 849,
-      "price": 594,
-      "date": "3 дек. 2026"
+      "title": "No Rest for the Wicked",
+      "app_id": 1371980,
+      "old_price": 1700,
+      "price": 1190,
+      "date": "4 дек. 2026"
     },
     {
       "type": "deal",
@@ -55,7 +55,15 @@
       "app_id": 5279840,
       "old_price": 360,
       "price": 288,
-      "date": "3 дек. 2026"
+      "date": "4 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Dumpster Gang",
+      "app_id": 2870790,
+      "old_price": 499,
+      "price": 424,
+      "date": "4 дек. 2026"
     },
     {
       "type": "deal",
@@ -63,23 +71,15 @@
       "app_id": 3161310,
       "old_price": 1400,
       "price": 1190,
-      "date": "3 дек. 2026"
+      "date": "4 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Blind Descent",
-      "app_id": 1209970,
-      "old_price": 699,
-      "price": 629,
-      "date": "3 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Am I Nima",
-      "app_id": 3224600,
-      "old_price": 800,
-      "price": 720,
-      "date": "3 дек. 2026"
+      "title": "HUNGER",
+      "app_id": 1752080,
+      "old_price": 2499,
+      "price": 2249,
+      "date": "4 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "3 дек. 2026"
+      "date": "4 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "3 дек. 2026"
+      "date": "4 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "3 дек. 2026"
+      "date": "4 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,15 +111,31 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "3 дек. 2026"
+      "date": "4 дек. 2026"
     },
     {
       "type": "news",
-      "title": "The Dark Carnival Returns: Cosmic Chaos is Here",
-      "excerpt": "/3703047/22899be7a400f1b3da2bf9b0f267e93a4566c922.png You've all waited patiently -- most of you, anyway, not you, yes you, we see you, stop fidgeting -- and now you can finally ...",
+      "title": "Apex Legends вернёт праздничный Winter Express - событие начнётся 8 декабря",
+      "excerpt": "Respawn Entertainment представила событие Winter Express для королевской битвы от первого лица Apex Legends. Ролик показывает празднично оформленную карту World’s Edge и ограниченный по времени режим....",
+      "date": "3 дек. 2026",
+      "app_id": 1172470,
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567573991"
+    },
+    {
+      "type": "news",
+      "title": "Dota 2 получила продолжение \"Тёмного карнавала\" - обновление добавило кооперативный режим на четверых и новый ландшафт",
+      "excerpt": "Valve выпустила крупное обновление «Вселенский хаос» для Dota 2, которое продолжает сюжет события «Тёмный карнавал». Игроков ждут новая глава истории, кооперативный режим на четверых, тематический лан...",
       "date": "3 дек. 2026",
       "app_id": 570,
-      "url": "https://store.steampowered.com/news/app/570/view/1851095567570780"
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567571964"
+    },
+    {
+      "type": "news",
+      "title": "Гейб Ньюэлл хотел продать настоящий нож из Counter-Strike, но разработчики Valve убедили его отказаться от этой идеи",
+      "excerpt": "Уже бывший ведущий инженер Valve Альфред Рейнольдс поговорил с журналистами из Kiwi Talkz и поделился занятными историями о работе с самим Гейбом Ньюэллом. Разработчик проработал в студии с 2002 по 20...",
+      "date": "3 дек. 2026",
+      "app_id": 730,
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567571742"
     },
     {
       "type": "news",
@@ -128,22 +144,6 @@
       "date": "1 дек. 2026",
       "app_id": 230410,
       "url": "https://store.steampowered.com/news/app/230410/view/1850460853004828"
-    },
-    {
-      "type": "news",
-      "title": "Upcoming Matchmaking Test - 12/01/2026",
-      "excerpt": "📋TESTING:Our upcoming matchmaking test will merge regions for Wildcard and Mixtape matches for players in Brazil (into US Central) and Australia (into Southeast Asia). The goal for these tests is to r...",
-      "date": "1 дек. 2026",
-      "app_id": 1172470,
-      "url": "https://store.steampowered.com/news/app/1172470/view/1850460853004646"
-    },
-    {
-      "type": "news",
-      "title": "Counter-Strike 2 Update",
-      "excerpt": "CobblestoneFixed a spot in princess tower where the bomb could be thrown out of reachFixed some bad wall bang locationsFixes for smoother player movement throughout the levelFixed some bad boosts and...",
-      "date": "23 нояб. 2026",
-      "app_id": 730,
-      "url": "https://store.steampowered.com/news/app/730/view/1849827110444052"
     }
   ]
 }

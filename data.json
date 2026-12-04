@@ -1,20 +1,12 @@
 {
-  "updated_at": "04.12, 07:30",
+  "updated_at": "04.12, 20:18",
   "items": [
     {
       "type": "deal",
-      "title": "Atomic Heart",
-      "app_id": 668580,
-      "old_price": 2499,
-      "price": 499,
-      "date": "4 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Warhammer 40,000: Space Marine 2",
-      "app_id": 2183900,
-      "old_price": 3199,
-      "price": 799,
+      "title": "Half-Life: Alyx",
+      "app_id": 546560,
+      "old_price": 2650,
+      "price": 662,
       "date": "4 дек. 2026"
     },
     {
@@ -35,18 +27,26 @@
     },
     {
       "type": "deal",
-      "title": "Palworld",
-      "app_id": 1623730,
-      "old_price": 1100,
-      "price": 770,
+      "title": "Phasmophobia",
+      "app_id": 739630,
+      "old_price": 849,
+      "price": 594,
       "date": "4 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "No Rest for the Wicked",
-      "app_id": 1371980,
-      "old_price": 1700,
-      "price": 1190,
+      "title": "Lost Bitcoin",
+      "app_id": 5427110,
+      "old_price": 360,
+      "price": 288,
+      "date": "4 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Dirt Town",
+      "app_id": 5275590,
+      "old_price": 1150,
+      "price": 920,
       "date": "4 дек. 2026"
     },
     {
@@ -115,6 +115,14 @@
     },
     {
       "type": "news",
+      "title": "Warframe: Tau Arrives Next Week",
+      "excerpt": "After 13 years, Warframe is about to enter a bold new era — now experience the entire journey before the new update! A NEW SYSTEM AWAITS /4437469/afdd43470b6d0d667d986235d1df3ed4a065...",
+      "date": "4 дек. 2026",
+      "app_id": 230410,
+      "url": "https://store.steampowered.com/news/app/230410/view/1851095567579290"
+    },
+    {
+      "type": "news",
       "title": "Apex Legends вернёт праздничный Winter Express - событие начнётся 8 декабря",
       "excerpt": "Respawn Entertainment представила событие Winter Express для королевской битвы от первого лица Apex Legends. Ролик показывает празднично оформленную карту World’s Edge и ограниченный по времени режим....",
       "date": "3 дек. 2026",
@@ -136,14 +144,6 @@
       "date": "3 дек. 2026",
       "app_id": 730,
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567571742"
-    },
-    {
-      "type": "news",
-      "title": "Tennobaum 2026",
-      "excerpt": "Share some holiday cheer with your fellow Tenno and their Companions! Join the Companion Calendar Contest and support the Humane...",
-      "date": "1 дек. 2026",
-      "app_id": 230410,
-      "url": "https://store.steampowered.com/news/app/230410/view/1850460853004828"
     }
   ]
 }

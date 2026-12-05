@@ -1,14 +1,6 @@
 {
-  "updated_at": "05.12, 15:28",
+  "updated_at": "05.12, 23:50",
   "items": [
-    {
-      "type": "deal",
-      "title": "Half-Life: Alyx",
-      "app_id": 546560,
-      "old_price": 2650,
-      "price": 662,
-      "date": "5 дек. 2026"
-    },
     {
       "type": "deal",
       "title": "DayZ",
@@ -27,10 +19,26 @@
     },
     {
       "type": "deal",
-      "title": "Dirt Town",
-      "app_id": 5275590,
-      "old_price": 1150,
-      "price": 920,
+      "title": "Mewgenics",
+      "app_id": 686060,
+      "old_price": 1100,
+      "price": 770,
+      "date": "5 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Satisfactory",
+      "app_id": 526870,
+      "old_price": 1300,
+      "price": 910,
+      "date": "5 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Phasmophobia",
+      "app_id": 739630,
+      "old_price": 849,
+      "price": 594,
       "date": "5 дек. 2026"
     },
     {
@@ -43,10 +51,10 @@
     },
     {
       "type": "deal",
-      "title": "SCRAPSCRAP",
-      "app_id": 5279840,
-      "old_price": 360,
-      "price": 288,
+      "title": "Dirt Town",
+      "app_id": 5275590,
+      "old_price": 1150,
+      "price": 920,
       "date": "5 дек. 2026"
     },
     {
@@ -71,14 +79,6 @@
       "app_id": 1752080,
       "old_price": 2499,
       "price": 2249,
-      "date": "5 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "DungeonBox",
-      "app_id": 3788110,
-      "old_price": 1150,
-      "price": 1035,
       "date": "5 дек. 2026"
     },
     {

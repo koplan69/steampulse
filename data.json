@@ -1,14 +1,6 @@
 {
-  "updated_at": "06.12, 05:47",
+  "updated_at": "06.12, 15:14",
   "items": [
-    {
-      "type": "deal",
-      "title": "Half-Life: Alyx",
-      "app_id": 546560,
-      "old_price": 2650,
-      "price": 662,
-      "date": "6 дек. 2026"
-    },
     {
       "type": "deal",
       "title": "DayZ",
@@ -35,10 +27,18 @@
     },
     {
       "type": "deal",
-      "title": "Dirt Town",
-      "app_id": 5275590,
-      "old_price": 1150,
-      "price": 920,
+      "title": "Phasmophobia",
+      "app_id": 739630,
+      "old_price": 849,
+      "price": 594,
+      "date": "6 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Lost Bitcoin",
+      "app_id": 5427110,
+      "old_price": 360,
+      "price": 288,
       "date": "6 дек. 2026"
     },
     {
@@ -51,10 +51,10 @@
     },
     {
       "type": "deal",
-      "title": "Lost Bitcoin",
-      "app_id": 5427110,
-      "old_price": 360,
-      "price": 288,
+      "title": "Dirt Town",
+      "app_id": 5275590,
+      "old_price": 1150,
+      "price": 920,
       "date": "6 дек. 2026"
     },
     {

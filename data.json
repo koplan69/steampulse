@@ -1,5 +1,5 @@
 {
-  "updated_at": "06.12, 23:54",
+  "updated_at": "07.12, 06:11",
   "items": [
     {
       "type": "deal",
@@ -7,7 +7,15 @@
       "app_id": 221100,
       "old_price": 2790,
       "price": 1255,
-      "date": "6 дек. 2026"
+      "date": "7 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "DARK SOULS™: REMASTERED",
+      "app_id": 570940,
+      "old_price": 2399,
+      "price": 1199,
+      "date": "7 дек. 2026"
     },
     {
       "type": "deal",
@@ -15,7 +23,7 @@
       "app_id": 686060,
       "old_price": 1100,
       "price": 770,
-      "date": "6 дек. 2026"
+      "date": "7 дек. 2026"
     },
     {
       "type": "deal",
@@ -23,7 +31,7 @@
       "app_id": 526870,
       "old_price": 1300,
       "price": 910,
-      "date": "6 дек. 2026"
+      "date": "7 дек. 2026"
     },
     {
       "type": "deal",
@@ -31,23 +39,7 @@
       "app_id": 1799840,
       "old_price": 890,
       "price": 712,
-      "date": "6 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Lost Bitcoin",
-      "app_id": 5427110,
-      "old_price": 360,
-      "price": 288,
-      "date": "6 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "SCRAPSCRAP",
-      "app_id": 5279840,
-      "old_price": 360,
-      "price": 288,
-      "date": "6 дек. 2026"
+      "date": "7 дек. 2026"
     },
     {
       "type": "deal",
@@ -55,7 +47,23 @@
       "app_id": 5275590,
       "old_price": 1150,
       "price": 920,
-      "date": "6 дек. 2026"
+      "date": "7 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Lost Bitcoin",
+      "app_id": 5427110,
+      "old_price": 360,
+      "price": 288,
+      "date": "7 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "SCRAPSCRAP",
+      "app_id": 5279840,
+      "old_price": 360,
+      "price": 288,
+      "date": "7 дек. 2026"
     },
     {
       "type": "deal",
@@ -63,7 +71,7 @@
       "app_id": 2870790,
       "old_price": 499,
       "price": 424,
-      "date": "6 дек. 2026"
+      "date": "7 дек. 2026"
     },
     {
       "type": "deal",
@@ -71,15 +79,7 @@
       "app_id": 3161310,
       "old_price": 1400,
       "price": 1190,
-      "date": "6 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "HUNGER",
-      "app_id": 1752080,
-      "old_price": 2499,
-      "price": 2249,
-      "date": "6 дек. 2026"
+      "date": "7 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "6 дек. 2026"
+      "date": "7 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "6 дек. 2026"
+      "date": "7 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "6 дек. 2026"
+      "date": "7 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,7 +111,7 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "6 дек. 2026"
+      "date": "7 дек. 2026"
     },
     {
       "type": "news",

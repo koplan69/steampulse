@@ -1,6 +1,30 @@
 {
-  "updated_at": "08.12, 01:15",
+  "updated_at": "08.12, 17:39",
   "items": [
+    {
+      "type": "deal",
+      "title": "The Walking Dead: The Telltale Definitive Series",
+      "app_id": 1449690,
+      "old_price": 1600,
+      "price": 160,
+      "date": "8 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Warhammer 40,000: Rogue Trader",
+      "app_id": 2186680,
+      "old_price": 1599,
+      "price": 399,
+      "date": "8 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "DayZ",
+      "app_id": 221100,
+      "old_price": 2790,
+      "price": 1255,
+      "date": "8 дек. 2026"
+    },
     {
       "type": "deal",
       "title": "Hollow Knight",
@@ -11,18 +35,18 @@
     },
     {
       "type": "deal",
-      "title": "Project Zomboid",
-      "app_id": 108600,
-      "old_price": 1050,
-      "price": 630,
+      "title": "Teardown",
+      "app_id": 1167630,
+      "old_price": 1399,
+      "price": 699,
       "date": "8 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Mewgenics",
-      "app_id": 686060,
-      "old_price": 1100,
-      "price": 770,
+      "title": "Project Zomboid",
+      "app_id": 108600,
+      "old_price": 1050,
+      "price": 630,
       "date": "8 дек. 2026"
     },
     {
@@ -43,42 +67,18 @@
     },
     {
       "type": "deal",
-      "title": "SCRAPSCRAP",
-      "app_id": 5279840,
-      "old_price": 360,
-      "price": 288,
+      "title": "Dirt Town",
+      "app_id": 5275590,
+      "old_price": 1150,
+      "price": 920,
       "date": "8 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "TROLLHEIM: GNOMES",
-      "app_id": 4139890,
-      "old_price": 999,
-      "price": 799,
-      "date": "8 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Lost Bitcoin",
-      "app_id": 5427110,
-      "old_price": 360,
-      "price": 288,
-      "date": "8 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Unharvest",
-      "app_id": 5138990,
-      "old_price": 320,
-      "price": 256,
-      "date": "8 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Dumpster Gang",
-      "app_id": 2870790,
-      "old_price": 499,
-      "price": 424,
+      "title": "Guns of Eschaton",
+      "app_id": 3734220,
+      "old_price": 2450,
+      "price": 2205,
       "date": "8 дек. 2026"
     },
     {
@@ -115,6 +115,22 @@
     },
     {
       "type": "news",
+      "title": "Playoffs at the PGL Singapore Major",
+      "excerpt": "The Playoffs of the PGL Major Singapore 2026 are upon us, and eight teams have advanced to Singapore Ind...",
+      "date": "8 дек. 2026",
+      "app_id": 730,
+      "url": "https://store.steampowered.com/news/app/730/view/1851095567592272"
+    },
+    {
+      "type": "news",
+      "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
+      "excerpt": ".. Read more.",
+      "date": "8 дек. 2026",
+      "app_id": 230410,
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851095567592182"
+    },
+    {
+      "type": "news",
       "title": "Dota 2 Update - 12/7/2026",
       "excerpt": "Over the past few days we've made various bug fixes and improvements: Midway of Madness Games now award Seeing Stones for playing and half a candyworks reroll if Cogliacci is defeated Cogs earned now ...",
       "date": "7 дек. 2026",
@@ -128,22 +144,6 @@
       "date": "7 дек. 2026",
       "app_id": 1172470,
       "url": "https://store.steampowered.com/news/app/1172470/view/1851095567588736"
-    },
-    {
-      "type": "news",
-      "title": "Warframe: Tau Arrives Next Week",
-      "excerpt": "After 13 years, Warframe is about to enter a bold new era — now experience the entire journey before the new update! A NEW SYSTEM AWAITS /4437469/afdd43470b6d0d667d986235d1df3ed4a065...",
-      "date": "4 дек. 2026",
-      "app_id": 230410,
-      "url": "https://store.steampowered.com/news/app/230410/view/1851095567579290"
-    },
-    {
-      "type": "news",
-      "title": "Гейб Ньюэлл хотел продать настоящий нож из Counter-Strike, но разработчики Valve убедили его отказаться от этой идеи",
-      "excerpt": "Уже бывший ведущий инженер Valve Альфред Рейнольдс поговорил с журналистами из Kiwi Talkz и поделился занятными историями о работе с самим Гейбом Ньюэллом. Разработчик проработал в студии с 2002 по 20...",
-      "date": "3 дек. 2026",
-      "app_id": 730,
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567571742"
     }
   ]
 }

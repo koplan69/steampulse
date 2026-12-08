@@ -1,21 +1,21 @@
 {
-  "updated_at": "07.12, 06:11",
+  "updated_at": "08.12, 01:15",
   "items": [
     {
       "type": "deal",
-      "title": "DayZ",
-      "app_id": 221100,
-      "old_price": 2790,
-      "price": 1255,
-      "date": "7 дек. 2026"
+      "title": "Hollow Knight",
+      "app_id": 367520,
+      "old_price": 550,
+      "price": 275,
+      "date": "8 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "DARK SOULS™: REMASTERED",
-      "app_id": 570940,
-      "old_price": 2399,
-      "price": 1199,
-      "date": "7 дек. 2026"
+      "title": "Project Zomboid",
+      "app_id": 108600,
+      "old_price": 1050,
+      "price": 630,
+      "date": "8 дек. 2026"
     },
     {
       "type": "deal",
@@ -23,15 +23,15 @@
       "app_id": 686060,
       "old_price": 1100,
       "price": 770,
-      "date": "7 дек. 2026"
+      "date": "8 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Satisfactory",
-      "app_id": 526870,
-      "old_price": 1300,
-      "price": 910,
-      "date": "7 дек. 2026"
+      "title": "Hollow Knight: Silksong",
+      "app_id": 1030300,
+      "old_price": 710,
+      "price": 532,
+      "date": "8 дек. 2026"
     },
     {
       "type": "deal",
@@ -39,23 +39,7 @@
       "app_id": 1799840,
       "old_price": 890,
       "price": 712,
-      "date": "7 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Dirt Town",
-      "app_id": 5275590,
-      "old_price": 1150,
-      "price": 920,
-      "date": "7 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Lost Bitcoin",
-      "app_id": 5427110,
-      "old_price": 360,
-      "price": 288,
-      "date": "7 дек. 2026"
+      "date": "8 дек. 2026"
     },
     {
       "type": "deal",
@@ -63,7 +47,31 @@
       "app_id": 5279840,
       "old_price": 360,
       "price": 288,
-      "date": "7 дек. 2026"
+      "date": "8 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "TROLLHEIM: GNOMES",
+      "app_id": 4139890,
+      "old_price": 999,
+      "price": 799,
+      "date": "8 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Lost Bitcoin",
+      "app_id": 5427110,
+      "old_price": 360,
+      "price": 288,
+      "date": "8 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Unharvest",
+      "app_id": 5138990,
+      "old_price": 320,
+      "price": 256,
+      "date": "8 дек. 2026"
     },
     {
       "type": "deal",
@@ -71,15 +79,7 @@
       "app_id": 2870790,
       "old_price": 499,
       "price": 424,
-      "date": "7 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Hela: of Mice & Magic",
-      "app_id": 3161310,
-      "old_price": 1400,
-      "price": 1190,
-      "date": "7 дек. 2026"
+      "date": "8 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "7 дек. 2026"
+      "date": "8 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "7 дек. 2026"
+      "date": "8 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "7 дек. 2026"
+      "date": "8 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,7 +111,23 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "7 дек. 2026"
+      "date": "8 дек. 2026"
+    },
+    {
+      "type": "news",
+      "title": "Dota 2 Update - 12/7/2026",
+      "excerpt": "Over the past few days we've made various bug fixes and improvements: Midway of Madness Games now award Seeing Stones for playing and half a candyworks reroll if Cogliacci is defeated Cogs earned now ...",
+      "date": "7 дек. 2026",
+      "app_id": 570,
+      "url": "https://store.steampowered.com/news/app/570/view/1851095567589435"
+    },
+    {
+      "type": "news",
+      "title": "Drop into the cold zone in style",
+      "excerpt": "Winter has officially arrived in the Outlands! Shine up your loadout and squad up with your friends for the ultimate battle in Apex Legends™. Boot up and claim the Gold World's Edge Train Weapon charm...",
+      "date": "7 дек. 2026",
+      "app_id": 1172470,
+      "url": "https://store.steampowered.com/news/app/1172470/view/1851095567588736"
     },
     {
       "type": "news",
@@ -120,22 +136,6 @@
       "date": "4 дек. 2026",
       "app_id": 230410,
       "url": "https://store.steampowered.com/news/app/230410/view/1851095567579290"
-    },
-    {
-      "type": "news",
-      "title": "Apex Legends вернёт праздничный Winter Express - событие начнётся 8 декабря",
-      "excerpt": "Respawn Entertainment представила событие Winter Express для королевской битвы от первого лица Apex Legends. Ролик показывает празднично оформленную карту World’s Edge и ограниченный по времени режим....",
-      "date": "3 дек. 2026",
-      "app_id": 1172470,
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567573991"
-    },
-    {
-      "type": "news",
-      "title": "Dota 2 получила продолжение \"Тёмного карнавала\" - обновление добавило кооперативный режим на четверых и новый ландшафт",
-      "excerpt": "Valve выпустила крупное обновление «Вселенский хаос» для Dota 2, которое продолжает сюжет события «Тёмный карнавал». Игроков ждут новая глава истории, кооперативный режим на четверых, тематический лан...",
-      "date": "3 дек. 2026",
-      "app_id": 570,
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567571964"
     },
     {
       "type": "news",

@@ -1,14 +1,6 @@
 {
-  "updated_at": "09.12, 03:13",
+  "updated_at": "09.12, 19:57",
   "items": [
-    {
-      "type": "deal",
-      "title": "The Walking Dead: The Telltale Definitive Series",
-      "app_id": 1449690,
-      "old_price": 1600,
-      "price": 160,
-      "date": "9 дек. 2026"
-    },
     {
       "type": "deal",
       "title": "Warhammer 40,000: Rogue Trader",
@@ -19,18 +11,18 @@
     },
     {
       "type": "deal",
-      "title": "Half-Life: Alyx",
-      "app_id": 546560,
-      "old_price": 2650,
-      "price": 662,
-      "date": "9 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "The Outlast Trials",
       "app_id": 1304930,
       "old_price": 1300,
       "price": 390,
+      "date": "9 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "DayZ",
+      "app_id": 221100,
+      "old_price": 2790,
+      "price": 1255,
       "date": "9 дек. 2026"
     },
     {
@@ -59,10 +51,10 @@
     },
     {
       "type": "deal",
-      "title": "Queen's Domain",
-      "app_id": 1799840,
-      "old_price": 890,
-      "price": 712,
+      "title": "Dirt Town",
+      "app_id": 5275590,
+      "old_price": 1150,
+      "price": 920,
       "date": "9 дек. 2026"
     },
     {
@@ -71,6 +63,14 @@
       "app_id": 5279840,
       "old_price": 360,
       "price": 288,
+      "date": "9 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Dumpster Gang",
+      "app_id": 2870790,
+      "old_price": 499,
+      "price": 424,
       "date": "9 дек. 2026"
     },
     {
@@ -115,6 +115,14 @@
     },
     {
       "type": "news",
+      "title": "Warframe: Tau - Free Update Available Now",
+      "excerpt": "Join us for the start of a brand-new, evolving star system with our most ambitious update yet. Warframe: Tau is your introduction to the next era of Warframe. AWAKEN TO A NEW SYSTEM ...",
+      "date": "9 дек. 2026",
+      "app_id": 230410,
+      "url": "https://store.steampowered.com/news/app/230410/view/1851729137111087"
+    },
+    {
+      "type": "news",
       "title": "Apex Legends™: Winter Express Event",
       "excerpt": "Fight to take the train from the defending squad, or hold that festive train like your life depends on it.3 squads get on, only 1 gets offTake your pick from any Legend and one of 5 loadouts before yo...",
       "date": "8 дек. 2026",
@@ -128,14 +136,6 @@
       "date": "8 дек. 2026",
       "app_id": 730,
       "url": "https://store.steampowered.com/news/app/730/view/1851095567592272"
-    },
-    {
-      "type": "news",
-      "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
-      "excerpt": ".. Read more.",
-      "date": "8 дек. 2026",
-      "app_id": 230410,
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851095567592182"
     },
     {
       "type": "news",

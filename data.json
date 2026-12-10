@@ -1,21 +1,29 @@
 {
-  "updated_at": "09.12, 19:57",
+  "updated_at": "10.12, 12:58",
   "items": [
+    {
+      "type": "deal",
+      "title": "The Walking Dead: The Telltale Definitive Series",
+      "app_id": 1449690,
+      "old_price": 1600,
+      "price": 160,
+      "date": "10 дек. 2026"
+    },
     {
       "type": "deal",
       "title": "Warhammer 40,000: Rogue Trader",
       "app_id": 2186680,
       "old_price": 1599,
       "price": 399,
-      "date": "9 дек. 2026"
+      "date": "10 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "The Outlast Trials",
-      "app_id": 1304930,
-      "old_price": 1300,
-      "price": 390,
-      "date": "9 дек. 2026"
+      "title": "No Man's Sky",
+      "app_id": 275850,
+      "old_price": 1900,
+      "price": 760,
+      "date": "10 дек. 2026"
     },
     {
       "type": "deal",
@@ -23,7 +31,7 @@
       "app_id": 221100,
       "old_price": 2790,
       "price": 1255,
-      "date": "9 дек. 2026"
+      "date": "10 дек. 2026"
     },
     {
       "type": "deal",
@@ -31,7 +39,7 @@
       "app_id": 367520,
       "old_price": 550,
       "price": 275,
-      "date": "9 дек. 2026"
+      "date": "10 дек. 2026"
     },
     {
       "type": "deal",
@@ -39,7 +47,7 @@
       "app_id": 108600,
       "old_price": 1050,
       "price": 630,
-      "date": "9 дек. 2026"
+      "date": "10 дек. 2026"
     },
     {
       "type": "deal",
@@ -47,15 +55,7 @@
       "app_id": 1030300,
       "old_price": 710,
       "price": 532,
-      "date": "9 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Dirt Town",
-      "app_id": 5275590,
-      "old_price": 1150,
-      "price": 920,
-      "date": "9 дек. 2026"
+      "date": "10 дек. 2026"
     },
     {
       "type": "deal",
@@ -63,23 +63,23 @@
       "app_id": 5279840,
       "old_price": 360,
       "price": 288,
-      "date": "9 дек. 2026"
+      "date": "10 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Dumpster Gang",
-      "app_id": 2870790,
-      "old_price": 499,
-      "price": 424,
-      "date": "9 дек. 2026"
+      "title": "Ювелир Бездны",
+      "app_id": 3797790,
+      "old_price": 800,
+      "price": 704,
+      "date": "10 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Guns of Eschaton",
-      "app_id": 3734220,
-      "old_price": 2450,
-      "price": 2205,
-      "date": "9 дек. 2026"
+      "title": "Wartales: дополнение «Рыцари Фарденсы»",
+      "app_id": 5473430,
+      "old_price": 799,
+      "price": 719,
+      "date": "10 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "9 дек. 2026"
+      "date": "10 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "9 дек. 2026"
+      "date": "10 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "9 дек. 2026"
+      "date": "10 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,23 +111,31 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "9 дек. 2026"
+      "date": "10 дек. 2026"
     },
     {
       "type": "news",
-      "title": "Warframe: Tau - Free Update Available Now",
-      "excerpt": "Join us for the start of a brand-new, evolving star system with our most ambitious update yet. Warframe: Tau is your introduction to the next era of Warframe. AWAKEN TO A NEW SYSTEM ...",
+      "title": "Valve добавила в Dota 2 нового героя Bex & Bogg - дуэт ведьмы и пожирателя миров",
+      "excerpt": "В Dota 2 появился новый герой Bex & Bogg. Анонс опубликован на официальном сайте игры. По лору, Бекс — младшая ведьма второго ранга, которой все запрещали призывать Богг-Шуггота, пожирателя миров. Тот...",
+      "date": "9 дек. 2026",
+      "app_id": 570,
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137112196"
+    },
+    {
+      "type": "news",
+      "title": "Apex Legends: Latest Update - 12/09/2026",
+      "excerpt": "🛠️ADJUSTED: C.A.R. SMG Dev Note: The C.A.R. has been dominating the Cipher close-quarters meta. These changes increase its TTK slightly, reduce its damage output in extended firefights & 1 v 2+ scenar...",
+      "date": "9 дек. 2026",
+      "app_id": 1172470,
+      "url": "https://store.steampowered.com/news/app/1172470/view/1851729137111927"
+    },
+    {
+      "type": "news",
+      "title": "Kullervo Prime Access",
+      "excerpt": "Take advantage of instant access and acquire the Prime items you want by selecting from the Weapons, Prime, Complete and Accessories Packs, depending on your platform and preferences. You can also ear...",
       "date": "9 дек. 2026",
       "app_id": 230410,
-      "url": "https://store.steampowered.com/news/app/230410/view/1851729137111087"
-    },
-    {
-      "type": "news",
-      "title": "Apex Legends™: Winter Express Event",
-      "excerpt": "Fight to take the train from the defending squad, or hold that festive train like your life depends on it.3 squads get on, only 1 gets offTake your pick from any Legend and one of 5 loadouts before yo...",
-      "date": "8 дек. 2026",
-      "app_id": 1172470,
-      "url": "https://store.steampowered.com/news/app/1172470/view/1851095567593082"
+      "url": "https://store.steampowered.com/news/app/230410/view/1851729137111825"
     },
     {
       "type": "news",
@@ -136,14 +144,6 @@
       "date": "8 дек. 2026",
       "app_id": 730,
       "url": "https://store.steampowered.com/news/app/730/view/1851095567592272"
-    },
-    {
-      "type": "news",
-      "title": "Dota 2 Update - 12/7/2026",
-      "excerpt": "Over the past few days we've made various bug fixes and improvements: Midway of Madness Games now award Seeing Stones for playing and half a candyworks reroll if Cogliacci is defeated Cogs earned now ...",
-      "date": "7 дек. 2026",
-      "app_id": 570,
-      "url": "https://store.steampowered.com/news/app/570/view/1851095567589435"
     }
   ]
 }

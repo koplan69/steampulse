@@ -1,37 +1,37 @@
 {
-  "updated_at": "10.12, 12:58",
+  "updated_at": "11.12, 08:53",
   "items": [
     {
       "type": "deal",
-      "title": "The Walking Dead: The Telltale Definitive Series",
-      "app_id": 1449690,
-      "old_price": 1600,
-      "price": 160,
-      "date": "10 дек. 2026"
+      "title": "ASTRONEER",
+      "app_id": 361420,
+      "old_price": 1100,
+      "price": 110,
+      "date": "11 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Warhammer 40,000: Rogue Trader",
-      "app_id": 2186680,
-      "old_price": 1599,
-      "price": 399,
-      "date": "10 дек. 2026"
+      "title": "Mount & Blade II: Bannerlord",
+      "app_id": 261550,
+      "old_price": 2799,
+      "price": 1119,
+      "date": "11 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "No Man's Sky",
-      "app_id": 275850,
-      "old_price": 1900,
-      "price": 760,
-      "date": "10 дек. 2026"
+      "title": "Rust",
+      "app_id": 252490,
+      "old_price": 1699,
+      "price": 849,
+      "date": "11 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "DayZ",
-      "app_id": 221100,
-      "old_price": 2790,
-      "price": 1255,
-      "date": "10 дек. 2026"
+      "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "app_id": 1888160,
+      "old_price": 3599,
+      "price": 1799,
+      "date": "11 дек. 2026"
     },
     {
       "type": "deal",
@@ -39,7 +39,15 @@
       "app_id": 367520,
       "old_price": 550,
       "price": 275,
-      "date": "10 дек. 2026"
+      "date": "11 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Gothic 1 Remake",
+      "app_id": 1297900,
+      "old_price": 2699,
+      "price": 1619,
+      "date": "11 дек. 2026"
     },
     {
       "type": "deal",
@@ -47,7 +55,23 @@
       "app_id": 108600,
       "old_price": 1050,
       "price": 630,
-      "date": "10 дек. 2026"
+      "date": "11 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "app_id": 2288340,
+      "old_price": 4999,
+      "price": 3499,
+      "date": "11 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Witchfire",
+      "app_id": 3156770,
+      "old_price": 1699,
+      "price": 1189,
+      "date": "11 дек. 2026"
     },
     {
       "type": "deal",
@@ -55,31 +79,7 @@
       "app_id": 1030300,
       "old_price": 710,
       "price": 532,
-      "date": "10 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "SCRAPSCRAP",
-      "app_id": 5279840,
-      "old_price": 360,
-      "price": 288,
-      "date": "10 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Ювелир Бездны",
-      "app_id": 3797790,
-      "old_price": 800,
-      "price": 704,
-      "date": "10 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Wartales: дополнение «Рыцари Фарденсы»",
-      "app_id": 5473430,
-      "old_price": 799,
-      "price": 719,
-      "date": "10 дек. 2026"
+      "date": "11 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "10 дек. 2026"
+      "date": "11 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "10 дек. 2026"
+      "date": "11 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "10 дек. 2026"
+      "date": "11 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,7 +111,23 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "10 дек. 2026"
+      "date": "11 дек. 2026"
+    },
+    {
+      "type": "news",
+      "title": "Apex Legends: Latest Update 12/10/2026",
+      "excerpt": "FIXED:An issue in Diamond Goliath Matches where the Summary > Experience tab displayed an incorrect entry costsAn issue where players could attack enemies while temporarily invulnerable after respawni...",
+      "date": "11 дек. 2026",
+      "app_id": 1172470,
+      "url": "https://store.steampowered.com/news/app/1172470/view/1851729137116747"
+    },
+    {
+      "type": "news",
+      "title": "Warframe: Tau от Digital Extremes - масштабное бесплатное обновление уже доступно на всех платформах",
+      "excerpt": "Обновление Warframe: Tau теперь бесплатно доступно на ПК, консолях и мобильных устройствах. Это долгожданное событие, которое отвечает на вопрос десятилетней давности о выходе за пределы системы Оридж...",
+      "date": "10 дек. 2026",
+      "app_id": 230410,
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137114474"
     },
     {
       "type": "news",
@@ -120,22 +136,6 @@
       "date": "9 дек. 2026",
       "app_id": 570,
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137112196"
-    },
-    {
-      "type": "news",
-      "title": "Apex Legends: Latest Update - 12/09/2026",
-      "excerpt": "🛠️ADJUSTED: C.A.R. SMG Dev Note: The C.A.R. has been dominating the Cipher close-quarters meta. These changes increase its TTK slightly, reduce its damage output in extended firefights & 1 v 2+ scenar...",
-      "date": "9 дек. 2026",
-      "app_id": 1172470,
-      "url": "https://store.steampowered.com/news/app/1172470/view/1851729137111927"
-    },
-    {
-      "type": "news",
-      "title": "Kullervo Prime Access",
-      "excerpt": "Take advantage of instant access and acquire the Prime items you want by selecting from the Weapons, Prime, Complete and Accessories Packs, depending on your platform and preferences. You can also ear...",
-      "date": "9 дек. 2026",
-      "app_id": 230410,
-      "url": "https://store.steampowered.com/news/app/230410/view/1851729137111825"
     },
     {
       "type": "news",

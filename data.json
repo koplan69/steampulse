@@ -1,5 +1,5 @@
 {
-  "updated_at": "12.12, 05:05",
+  "updated_at": "12.12, 21:33",
   "items": [
     {
       "type": "deal",
@@ -23,14 +23,6 @@
       "app_id": 252490,
       "old_price": 1699,
       "price": 849,
-      "date": "12 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
-      "app_id": 1888160,
-      "old_price": 3599,
-      "price": 1799,
       "date": "12 дек. 2026"
     },
     {
@@ -83,6 +75,14 @@
     },
     {
       "type": "deal",
+      "title": "Dumpster Gang",
+      "app_id": 2870790,
+      "old_price": 499,
+      "price": 424,
+      "date": "12 дек. 2026"
+    },
+    {
+      "type": "deal",
       "title": "Counter-Strike 2",
       "app_id": 730,
       "old_price": 0,
@@ -115,6 +115,14 @@
     },
     {
       "type": "news",
+      "title": "The PGL Singapore Major Grand Finals",
+      "excerpt": "/3381077/fc872e428a2ea89432ed86e31b273e76dc645048.png Two teams remain and the Grand Finals of the PGL Singapore Major are set! FURIA have advanced to their second consecutive Ma...",
+      "date": "12 дек. 2026",
+      "app_id": 730,
+      "url": "https://store.steampowered.com/news/app/730/view/1851729137123967"
+    },
+    {
+      "type": "news",
       "title": "Apex Legends: Latest Update 12/10/2026",
       "excerpt": "FIXED:An issue in Diamond Goliath Matches where the Summary > Experience tab displayed an incorrect entry costsAn issue where players could attack enemies while temporarily invulnerable after respawni...",
       "date": "11 дек. 2026",
@@ -136,14 +144,6 @@
       "date": "9 дек. 2026",
       "app_id": 570,
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137112196"
-    },
-    {
-      "type": "news",
-      "title": "Playoffs at the PGL Singapore Major",
-      "excerpt": "The Playoffs of the PGL Major Singapore 2026 are upon us, and eight teams have advanced to Singapore Ind...",
-      "date": "8 дек. 2026",
-      "app_id": 730,
-      "url": "https://store.steampowered.com/news/app/730/view/1851095567592272"
     }
   ]
 }

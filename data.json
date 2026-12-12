@@ -1,5 +1,5 @@
 {
-  "updated_at": "11.12, 08:53",
+  "updated_at": "12.12, 05:05",
   "items": [
     {
       "type": "deal",
@@ -7,7 +7,7 @@
       "app_id": 361420,
       "old_price": 1100,
       "price": 110,
-      "date": "11 дек. 2026"
+      "date": "12 дек. 2026"
     },
     {
       "type": "deal",
@@ -15,7 +15,7 @@
       "app_id": 261550,
       "old_price": 2799,
       "price": 1119,
-      "date": "11 дек. 2026"
+      "date": "12 дек. 2026"
     },
     {
       "type": "deal",
@@ -23,7 +23,7 @@
       "app_id": 252490,
       "old_price": 1699,
       "price": 849,
-      "date": "11 дек. 2026"
+      "date": "12 дек. 2026"
     },
     {
       "type": "deal",
@@ -31,7 +31,7 @@
       "app_id": 1888160,
       "old_price": 3599,
       "price": 1799,
-      "date": "11 дек. 2026"
+      "date": "12 дек. 2026"
     },
     {
       "type": "deal",
@@ -39,15 +39,7 @@
       "app_id": 367520,
       "old_price": 550,
       "price": 275,
-      "date": "11 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Gothic 1 Remake",
-      "app_id": 1297900,
-      "old_price": 2699,
-      "price": 1619,
-      "date": "11 дек. 2026"
+      "date": "12 дек. 2026"
     },
     {
       "type": "deal",
@@ -55,15 +47,23 @@
       "app_id": 108600,
       "old_price": 1050,
       "price": 630,
-      "date": "11 дек. 2026"
+      "date": "12 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "ACE COMBAT 8: WINGS OF THEVE",
-      "app_id": 2288340,
-      "old_price": 4999,
-      "price": 3499,
-      "date": "11 дек. 2026"
+      "title": "Gothic 1 Remake",
+      "app_id": 1297900,
+      "old_price": 2699,
+      "price": 1619,
+      "date": "12 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "R.E.P.O.",
+      "app_id": 3241660,
+      "old_price": 424,
+      "price": 275,
+      "date": "12 дек. 2026"
     },
     {
       "type": "deal",
@@ -71,7 +71,7 @@
       "app_id": 3156770,
       "old_price": 1699,
       "price": 1189,
-      "date": "11 дек. 2026"
+      "date": "12 дек. 2026"
     },
     {
       "type": "deal",
@@ -79,7 +79,7 @@
       "app_id": 1030300,
       "old_price": 710,
       "price": 532,
-      "date": "11 дек. 2026"
+      "date": "12 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "11 дек. 2026"
+      "date": "12 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "11 дек. 2026"
+      "date": "12 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "11 дек. 2026"
+      "date": "12 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,7 +111,7 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "11 дек. 2026"
+      "date": "12 дек. 2026"
     },
     {
       "type": "news",

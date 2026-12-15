@@ -1,13 +1,21 @@
 {
-  "updated_at": "14.12, 03:14",
+  "updated_at": "15.12, 00:30",
   "items": [
+    {
+      "type": "deal",
+      "title": "ICARUS",
+      "app_id": 1149460,
+      "old_price": 1400,
+      "price": 140,
+      "date": "15 дек. 2026"
+    },
     {
       "type": "deal",
       "title": "ASTRONEER",
       "app_id": 361420,
       "old_price": 1100,
       "price": 110,
-      "date": "14 дек. 2026"
+      "date": "15 дек. 2026"
     },
     {
       "type": "deal",
@@ -15,15 +23,15 @@
       "app_id": 1304930,
       "old_price": 1300,
       "price": 390,
-      "date": "14 дек. 2026"
+      "date": "15 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Mount & Blade II: Bannerlord",
-      "app_id": 261550,
-      "old_price": 2799,
-      "price": 1119,
-      "date": "14 дек. 2026"
+      "title": "No Man's Sky",
+      "app_id": 275850,
+      "old_price": 1900,
+      "price": 760,
+      "date": "15 дек. 2026"
     },
     {
       "type": "deal",
@@ -31,23 +39,7 @@
       "app_id": 252490,
       "old_price": 1699,
       "price": 849,
-      "date": "14 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Hollow Knight",
-      "app_id": 367520,
-      "old_price": 550,
-      "price": 275,
-      "date": "14 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Project Zomboid",
-      "app_id": 108600,
-      "old_price": 1050,
-      "price": 630,
-      "date": "14 дек. 2026"
+      "date": "15 дек. 2026"
     },
     {
       "type": "deal",
@@ -55,7 +47,7 @@
       "app_id": 1297900,
       "old_price": 2699,
       "price": 1619,
-      "date": "14 дек. 2026"
+      "date": "15 дек. 2026"
     },
     {
       "type": "deal",
@@ -63,23 +55,31 @@
       "app_id": 3241660,
       "old_price": 424,
       "price": 275,
-      "date": "14 дек. 2026"
+      "date": "15 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Witchfire",
-      "app_id": 3156770,
-      "old_price": 1699,
-      "price": 1189,
-      "date": "14 дек. 2026"
+      "title": "Palworld",
+      "app_id": 1623730,
+      "old_price": 1100,
+      "price": 770,
+      "date": "15 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Hollow Knight: Silksong",
-      "app_id": 1030300,
-      "old_price": 710,
-      "price": 532,
-      "date": "14 дек. 2026"
+      "title": "Satisfactory",
+      "app_id": 526870,
+      "old_price": 1300,
+      "price": 910,
+      "date": "15 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Standard Procedures",
+      "app_id": 3585490,
+      "old_price": 445,
+      "price": 400,
+      "date": "15 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "14 дек. 2026"
+      "date": "15 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "14 дек. 2026"
+      "date": "15 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "14 дек. 2026"
+      "date": "15 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,7 +111,23 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "14 дек. 2026"
+      "date": "15 дек. 2026"
+    },
+    {
+      "type": "news",
+      "title": "Apex Legends: Latest Update 12/14/2026",
+      "excerpt": "INVESTIGATING:We are investigating an active issue impacting network connectivity for some players. Currently, the reach and impact of these issues is believed to be minimal.",
+      "date": "14 дек. 2026",
+      "app_id": 1172470,
+      "url": "https://store.steampowered.com/news/app/1172470/view/1851729137130705"
+    },
+    {
+      "type": "news",
+      "title": "Tau Bundles Available Now",
+      "excerpt": "Between the rain-slick streets of Fornax and the battle-scarred wastelands of Perita, there's no shortage of threats waiting for you in Tau, Tenno. Make sure you have all the equipment you need to tak...",
+      "date": "14 дек. 2026",
+      "app_id": 230410,
+      "url": "https://store.steampowered.com/news/app/230410/view/1851729137130681"
     },
     {
       "type": "news",
@@ -120,22 +136,6 @@
       "date": "12 дек. 2026",
       "app_id": 730,
       "url": "https://store.steampowered.com/news/app/730/view/1851729137123967"
-    },
-    {
-      "type": "news",
-      "title": "Apex Legends: Latest Update 12/10/2026",
-      "excerpt": "FIXED:An issue in Diamond Goliath Matches where the Summary > Experience tab displayed an incorrect entry costsAn issue where players could attack enemies while temporarily invulnerable after respawni...",
-      "date": "11 дек. 2026",
-      "app_id": 1172470,
-      "url": "https://store.steampowered.com/news/app/1172470/view/1851729137116747"
-    },
-    {
-      "type": "news",
-      "title": "Warframe: Tau от Digital Extremes - масштабное бесплатное обновление уже доступно на всех платформах",
-      "excerpt": "Обновление Warframe: Tau теперь бесплатно доступно на ПК, консолях и мобильных устройствах. Это долгожданное событие, которое отвечает на вопрос десятилетней давности о выходе за пределы системы Оридж...",
-      "date": "10 дек. 2026",
-      "app_id": 230410,
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137114474"
     },
     {
       "type": "news",

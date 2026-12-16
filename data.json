@@ -1,5 +1,5 @@
 {
-  "updated_at": "15.12, 00:30",
+  "updated_at": "16.12, 01:54",
   "items": [
     {
       "type": "deal",
@@ -7,7 +7,7 @@
       "app_id": 1149460,
       "old_price": 1400,
       "price": 140,
-      "date": "15 дек. 2026"
+      "date": "16 дек. 2026"
     },
     {
       "type": "deal",
@@ -15,15 +15,7 @@
       "app_id": 361420,
       "old_price": 1100,
       "price": 110,
-      "date": "15 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "The Outlast Trials",
-      "app_id": 1304930,
-      "old_price": 1300,
-      "price": 390,
-      "date": "15 дек. 2026"
+      "date": "16 дек. 2026"
     },
     {
       "type": "deal",
@@ -31,7 +23,7 @@
       "app_id": 275850,
       "old_price": 1900,
       "price": 760,
-      "date": "15 дек. 2026"
+      "date": "16 дек. 2026"
     },
     {
       "type": "deal",
@@ -39,7 +31,7 @@
       "app_id": 252490,
       "old_price": 1699,
       "price": 849,
-      "date": "15 дек. 2026"
+      "date": "16 дек. 2026"
     },
     {
       "type": "deal",
@@ -47,7 +39,7 @@
       "app_id": 1297900,
       "old_price": 2699,
       "price": 1619,
-      "date": "15 дек. 2026"
+      "date": "16 дек. 2026"
     },
     {
       "type": "deal",
@@ -55,7 +47,7 @@
       "app_id": 3241660,
       "old_price": 424,
       "price": 275,
-      "date": "15 дек. 2026"
+      "date": "16 дек. 2026"
     },
     {
       "type": "deal",
@@ -63,15 +55,23 @@
       "app_id": 1623730,
       "old_price": 1100,
       "price": 770,
-      "date": "15 дек. 2026"
+      "date": "16 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Satisfactory",
-      "app_id": 526870,
-      "old_price": 1300,
-      "price": 910,
-      "date": "15 дек. 2026"
+      "title": "Witchfire",
+      "app_id": 3156770,
+      "old_price": 1699,
+      "price": 1189,
+      "date": "16 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Dirt Town",
+      "app_id": 5275590,
+      "old_price": 1150,
+      "price": 920,
+      "date": "16 дек. 2026"
     },
     {
       "type": "deal",
@@ -79,7 +79,7 @@
       "app_id": 3585490,
       "old_price": 445,
       "price": 400,
-      "date": "15 дек. 2026"
+      "date": "16 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "15 дек. 2026"
+      "date": "16 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "15 дек. 2026"
+      "date": "16 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "15 дек. 2026"
+      "date": "16 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,7 +111,15 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "15 дек. 2026"
+      "date": "16 дек. 2026"
+    },
+    {
+      "type": "news",
+      "title": "Warframe: Tau Official Soundtrack",
+      "excerpt": "Our most expansive update ever is now yours to explore, opening up a new Star Chart set among the twin suns of the distant Tau System — beginning with the ring city of Fornax. This gritty, noir-themed...",
+      "date": "15 дек. 2026",
+      "app_id": 230410,
+      "url": "https://store.steampowered.com/news/app/230410/view/1851729137134552"
     },
     {
       "type": "news",
@@ -120,14 +128,6 @@
       "date": "14 дек. 2026",
       "app_id": 1172470,
       "url": "https://store.steampowered.com/news/app/1172470/view/1851729137130705"
-    },
-    {
-      "type": "news",
-      "title": "Tau Bundles Available Now",
-      "excerpt": "Between the rain-slick streets of Fornax and the battle-scarred wastelands of Perita, there's no shortage of threats waiting for you in Tau, Tenno. Make sure you have all the equipment you need to tak...",
-      "date": "14 дек. 2026",
-      "app_id": 230410,
-      "url": "https://store.steampowered.com/news/app/230410/view/1851729137130681"
     },
     {
       "type": "news",

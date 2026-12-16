@@ -1,5 +1,5 @@
 {
-  "updated_at": "16.12, 16:41",
+  "updated_at": "16.12, 23:45",
   "items": [
     {
       "type": "deal",
@@ -19,18 +19,10 @@
     },
     {
       "type": "deal",
-      "title": "REMNANT II®",
-      "app_id": 1282100,
-      "old_price": 2869,
-      "price": 286,
-      "date": "16 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Mount & Blade II: Bannerlord",
-      "app_id": 261550,
-      "old_price": 2799,
-      "price": 1119,
+      "title": "The Outlast Trials",
+      "app_id": 1304930,
+      "old_price": 1300,
+      "price": 390,
       "date": "16 дек. 2026"
     },
     {
@@ -39,6 +31,14 @@
       "app_id": 252490,
       "old_price": 1699,
       "price": 849,
+      "date": "16 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "app_id": 1888160,
+      "old_price": 3599,
+      "price": 1799,
       "date": "16 дек. 2026"
     },
     {
@@ -67,10 +67,10 @@
     },
     {
       "type": "deal",
-      "title": "Dirt Town",
-      "app_id": 5275590,
-      "old_price": 1150,
-      "price": 920,
+      "title": "Palworld",
+      "app_id": 1623730,
+      "old_price": 1100,
+      "price": 770,
       "date": "16 дек. 2026"
     },
     {
@@ -115,27 +115,27 @@
     },
     {
       "type": "news",
-      "title": "Matthew Mercer says his first role in Warframe was the result of a long 'social dance' between himself and creative director Rebecca Ford",
-      "excerpt": "Primarily, he's found working with Digital Extremes to be very positive: \"As people who have existed in the gaming space for a long time, it's sadly not that common to have a company like DE that has ...",
+      "title": "Counter-Strike 2 Update",
+      "excerpt": "Champions Autograph Stickers are now available for purchase in the Major Shop, congratulations to FURIA!All stickers in the Major Shop are now on sale. CacheFixed a pixel gap on ammo crates in Bombsi...",
       "date": "16 дек. 2026",
-      "app_id": 230410,
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1852363463725110"
+      "app_id": 730,
+      "url": "https://store.steampowered.com/news/app/730/view/1852363463726828"
     },
     {
       "type": "news",
-      "title": "СМИ: Дэвид Литч возглавит съемки фильма по Apex Legends",
-      "excerpt": "Киноиндустрия готовится к очередной громкой игровой адаптации: по мотивам знаменитого шутера Apex Legends от компании Electronic Arts снимут полнометражный фильм. По информации инсайдерского ресурса T...",
+      "title": "Anti-Cheat Enforcement Update - 12/16/2026",
+      "excerpt": "We are continuing to expand our anti-cheat efforts across all platforms, with a particular focus on addressing unauthorized controller hardware and software that provide unfair gameplay advantages.Con...",
       "date": "16 дек. 2026",
       "app_id": 1172470,
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463723272"
+      "url": "https://store.steampowered.com/news/app/1172470/view/1852363463725892"
     },
     {
       "type": "news",
-      "title": "The PGL Singapore Major Grand Finals",
-      "excerpt": "/3381077/fc872e428a2ea89432ed86e31b273e76dc645048.png Two teams remain and the Grand Finals of the PGL Singapore Major are set! FURIA have advanced to their second consecutive Ma...",
-      "date": "12 дек. 2026",
-      "app_id": 730,
-      "url": "https://store.steampowered.com/news/app/730/view/1851729137123967"
+      "title": "TennoGen Tau Available Now",
+      "excerpt": "Journey to Tau in style with an all-new collection of Community-made Customizations! TennoGen Tau is now available on all platfo...",
+      "date": "16 дек. 2026",
+      "app_id": 230410,
+      "url": "https://store.steampowered.com/news/app/230410/view/1852363463725444"
     },
     {
       "type": "news",

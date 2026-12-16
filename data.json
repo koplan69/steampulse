@@ -1,5 +1,5 @@
 {
-  "updated_at": "16.12, 01:54",
+  "updated_at": "16.12, 16:41",
   "items": [
     {
       "type": "deal",
@@ -19,10 +19,18 @@
     },
     {
       "type": "deal",
-      "title": "No Man's Sky",
-      "app_id": 275850,
-      "old_price": 1900,
-      "price": 760,
+      "title": "REMNANT II®",
+      "app_id": 1282100,
+      "old_price": 2869,
+      "price": 286,
+      "date": "16 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Mount & Blade II: Bannerlord",
+      "app_id": 261550,
+      "old_price": 2799,
+      "price": 1119,
       "date": "16 дек. 2026"
     },
     {
@@ -47,14 +55,6 @@
       "app_id": 3241660,
       "old_price": 424,
       "price": 275,
-      "date": "16 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Palworld",
-      "app_id": 1623730,
-      "old_price": 1100,
-      "price": 770,
       "date": "16 дек. 2026"
     },
     {
@@ -115,19 +115,19 @@
     },
     {
       "type": "news",
-      "title": "Warframe: Tau Official Soundtrack",
-      "excerpt": "Our most expansive update ever is now yours to explore, opening up a new Star Chart set among the twin suns of the distant Tau System — beginning with the ring city of Fornax. This gritty, noir-themed...",
-      "date": "15 дек. 2026",
+      "title": "Matthew Mercer says his first role in Warframe was the result of a long 'social dance' between himself and creative director Rebecca Ford",
+      "excerpt": "Primarily, he's found working with Digital Extremes to be very positive: \"As people who have existed in the gaming space for a long time, it's sadly not that common to have a company like DE that has ...",
+      "date": "16 дек. 2026",
       "app_id": 230410,
-      "url": "https://store.steampowered.com/news/app/230410/view/1851729137134552"
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1852363463725110"
     },
     {
       "type": "news",
-      "title": "Apex Legends: Latest Update 12/14/2026",
-      "excerpt": "INVESTIGATING:We are investigating an active issue impacting network connectivity for some players. Currently, the reach and impact of these issues is believed to be minimal.",
-      "date": "14 дек. 2026",
+      "title": "СМИ: Дэвид Литч возглавит съемки фильма по Apex Legends",
+      "excerpt": "Киноиндустрия готовится к очередной громкой игровой адаптации: по мотивам знаменитого шутера Apex Legends от компании Electronic Arts снимут полнометражный фильм. По информации инсайдерского ресурса T...",
+      "date": "16 дек. 2026",
       "app_id": 1172470,
-      "url": "https://store.steampowered.com/news/app/1172470/view/1851729137130705"
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463723272"
     },
     {
       "type": "news",

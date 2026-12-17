@@ -1,5 +1,5 @@
 {
-  "updated_at": "17.12, 04:38",
+  "updated_at": "17.12, 12:22",
   "items": [
     {
       "type": "deal",
@@ -19,10 +19,10 @@
     },
     {
       "type": "deal",
-      "title": "The Outlast Trials",
-      "app_id": 1304930,
-      "old_price": 1300,
-      "price": 390,
+      "title": "REMNANT II®",
+      "app_id": 1282100,
+      "old_price": 2869,
+      "price": 286,
       "date": "17 дек. 2026"
     },
     {
@@ -51,10 +51,18 @@
     },
     {
       "type": "deal",
-      "title": "ACE COMBAT 8: WINGS OF THEVE",
-      "app_id": 2288340,
-      "old_price": 4999,
-      "price": 3499,
+      "title": "Gothic 1 Remake",
+      "app_id": 1297900,
+      "old_price": 2699,
+      "price": 1619,
+      "date": "17 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "R.E.P.O.",
+      "app_id": 3241660,
+      "old_price": 424,
+      "price": 275,
       "date": "17 дек. 2026"
     },
     {
@@ -63,14 +71,6 @@
       "app_id": 1623730,
       "old_price": 1100,
       "price": 770,
-      "date": "17 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
-      "app_id": 4818880,
-      "old_price": 1500,
-      "price": 1200,
       "date": "17 дек. 2026"
     },
     {

@@ -1,14 +1,6 @@
 {
-  "updated_at": "18.12, 11:58",
+  "updated_at": "18.12, 17:35",
   "items": [
-    {
-      "type": "deal",
-      "title": "Slime Rancher",
-      "app_id": 433340,
-      "old_price": 799,
-      "price": 79,
-      "date": "18 дек. 2026"
-    },
     {
       "type": "deal",
       "title": "Detroit: Become Human",
@@ -59,6 +51,14 @@
     },
     {
       "type": "deal",
+      "title": "Black Myth: Wukong",
+      "app_id": 2358720,
+      "old_price": 3599,
+      "price": 2519,
+      "date": "18 дек. 2026"
+    },
+    {
+      "type": "deal",
       "title": "Bodycam",
       "app_id": 2406770,
       "old_price": 1200,
@@ -67,18 +67,18 @@
     },
     {
       "type": "deal",
-      "title": "Hollow Knight: Silksong",
-      "app_id": 1030300,
-      "old_price": 710,
-      "price": 532,
-      "date": "18 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "Crimson Desert Enhanced",
       "app_id": 3321460,
       "old_price": 4299,
       "price": 3439,
+      "date": "18 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Enshrouded",
+      "app_id": 1203620,
+      "old_price": 1599,
+      "price": 1279,
       "date": "18 дек. 2026"
     },
     {

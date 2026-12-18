@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12, 17:35",
+  "updated_at": "18.12, 21:35",
   "items": [
     {
       "type": "deal",
@@ -7,6 +7,14 @@
       "app_id": 1222140,
       "old_price": 2999,
       "price": 299,
+      "date": "18 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Warhammer 40,000: Space Marine 2",
+      "app_id": 2183900,
+      "old_price": 3199,
+      "price": 767,
       "date": "18 дек. 2026"
     },
     {
@@ -27,14 +35,6 @@
     },
     {
       "type": "deal",
-      "title": "Stardew Valley",
-      "app_id": 413150,
-      "old_price": 299,
-      "price": 179,
-      "date": "18 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "ELDEN RING",
       "app_id": 1245620,
       "old_price": 3599,
@@ -47,14 +47,6 @@
       "app_id": 1086940,
       "old_price": 1999,
       "price": 1299,
-      "date": "18 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Black Myth: Wukong",
-      "app_id": 2358720,
-      "old_price": 3599,
-      "price": 2519,
       "date": "18 дек. 2026"
     },
     {
@@ -79,6 +71,14 @@
       "app_id": 1203620,
       "old_price": 1599,
       "price": 1279,
+      "date": "18 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Standard Procedures",
+      "app_id": 3585490,
+      "old_price": 445,
+      "price": 400,
       "date": "18 дек. 2026"
     },
     {

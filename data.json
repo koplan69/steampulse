@@ -1,5 +1,5 @@
 {
-  "updated_at": "18.12, 21:35",
+  "updated_at": "19.12, 03:51",
   "items": [
     {
       "type": "deal",
@@ -7,15 +7,7 @@
       "app_id": 1222140,
       "old_price": 2999,
       "price": 299,
-      "date": "18 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Warhammer 40,000: Space Marine 2",
-      "app_id": 2183900,
-      "old_price": 3199,
-      "price": 767,
-      "date": "18 дек. 2026"
+      "date": "19 дек. 2026"
     },
     {
       "type": "deal",
@@ -23,15 +15,23 @@
       "app_id": 1326470,
       "old_price": 1100,
       "price": 297,
-      "date": "18 дек. 2026"
+      "date": "19 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Ready or Not",
-      "app_id": 1144200,
-      "old_price": 2240,
-      "price": 896,
-      "date": "18 дек. 2026"
+      "title": "ARC Raiders",
+      "app_id": 1808500,
+      "old_price": 3220,
+      "price": 1610,
+      "date": "19 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Stardew Valley",
+      "app_id": 413150,
+      "old_price": 299,
+      "price": 179,
+      "date": "19 дек. 2026"
     },
     {
       "type": "deal",
@@ -39,7 +39,7 @@
       "app_id": 1245620,
       "old_price": 3599,
       "price": 2339,
-      "date": "18 дек. 2026"
+      "date": "19 дек. 2026"
     },
     {
       "type": "deal",
@@ -47,7 +47,15 @@
       "app_id": 1086940,
       "old_price": 1999,
       "price": 1299,
-      "date": "18 дек. 2026"
+      "date": "19 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Clair Obscur: Expedition 33",
+      "app_id": 1903340,
+      "old_price": 3499,
+      "price": 2449,
+      "date": "19 дек. 2026"
     },
     {
       "type": "deal",
@@ -55,7 +63,7 @@
       "app_id": 2406770,
       "old_price": 1200,
       "price": 900,
-      "date": "18 дек. 2026"
+      "date": "19 дек. 2026"
     },
     {
       "type": "deal",
@@ -63,15 +71,7 @@
       "app_id": 3321460,
       "old_price": 4299,
       "price": 3439,
-      "date": "18 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Enshrouded",
-      "app_id": 1203620,
-      "old_price": 1599,
-      "price": 1279,
-      "date": "18 дек. 2026"
+      "date": "19 дек. 2026"
     },
     {
       "type": "deal",
@@ -79,7 +79,7 @@
       "app_id": 3585490,
       "old_price": 445,
       "price": 400,
-      "date": "18 дек. 2026"
+      "date": "19 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "18 дек. 2026"
+      "date": "19 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "18 дек. 2026"
+      "date": "19 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "18 дек. 2026"
+      "date": "19 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,7 +111,15 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "18 дек. 2026"
+      "date": "19 дек. 2026"
+    },
+    {
+      "type": "news",
+      "title": "Tau Weekend Alerts Are Live!",
+      "excerpt": "Your journey to Tau awaits, Tenno! Whether you’re already exploring everything our latest update has to offer or are still working your way towards Tau, jump into Warframe this weekend and take advant...",
+      "date": "18 дек. 2026",
+      "app_id": 230410,
+      "url": "https://store.steampowered.com/news/app/230410/view/1852363463739317"
     },
     {
       "type": "news",
@@ -128,14 +136,6 @@
       "date": "16 дек. 2026",
       "app_id": 730,
       "url": "https://store.steampowered.com/news/app/730/view/1852363463726828"
-    },
-    {
-      "type": "news",
-      "title": "TennoGen Tau Available Now",
-      "excerpt": "Journey to Tau in style with an all-new collection of Community-made Customizations! TennoGen Tau is now available on all platfo...",
-      "date": "16 дек. 2026",
-      "app_id": 230410,
-      "url": "https://store.steampowered.com/news/app/230410/view/1852363463725444"
     },
     {
       "type": "news",

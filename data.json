@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12, 03:51",
+  "updated_at": "19.12, 11:29",
   "items": [
     {
       "type": "deal",
@@ -7,6 +7,14 @@
       "app_id": 1222140,
       "old_price": 2999,
       "price": 299,
+      "date": "19 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Warhammer 40,000: Space Marine 2",
+      "app_id": 2183900,
+      "old_price": 3199,
+      "price": 767,
       "date": "19 дек. 2026"
     },
     {
@@ -19,10 +27,10 @@
     },
     {
       "type": "deal",
-      "title": "ARC Raiders",
-      "app_id": 1808500,
-      "old_price": 3220,
-      "price": 1610,
+      "title": "Ready or Not",
+      "app_id": 1144200,
+      "old_price": 2240,
+      "price": 896,
       "date": "19 дек. 2026"
     },
     {
@@ -51,10 +59,10 @@
     },
     {
       "type": "deal",
-      "title": "Clair Obscur: Expedition 33",
-      "app_id": 1903340,
-      "old_price": 3499,
-      "price": 2449,
+      "title": "Project Zomboid",
+      "app_id": 108600,
+      "old_price": 1050,
+      "price": 703,
       "date": "19 дек. 2026"
     },
     {
@@ -71,14 +79,6 @@
       "app_id": 3321460,
       "old_price": 4299,
       "price": 3439,
-      "date": "19 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Standard Procedures",
-      "app_id": 3585490,
-      "old_price": 445,
-      "price": 400,
       "date": "19 дек. 2026"
     },
     {

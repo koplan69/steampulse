@@ -1,5 +1,5 @@
 {
-  "updated_at": "19.12, 11:29",
+  "updated_at": "19.12, 16:30",
   "items": [
     {
       "type": "deal",
@@ -35,10 +35,10 @@
     },
     {
       "type": "deal",
-      "title": "Stardew Valley",
-      "app_id": 413150,
-      "old_price": 299,
-      "price": 179,
+      "title": "Rust",
+      "app_id": 252490,
+      "old_price": 1699,
+      "price": 849,
       "date": "19 дек. 2026"
     },
     {
@@ -59,10 +59,10 @@
     },
     {
       "type": "deal",
-      "title": "Project Zomboid",
-      "app_id": 108600,
-      "old_price": 1050,
-      "price": 703,
+      "title": "Black Myth: Wukong",
+      "app_id": 2358720,
+      "old_price": 3599,
+      "price": 2519,
       "date": "19 дек. 2026"
     },
     {
@@ -75,10 +75,10 @@
     },
     {
       "type": "deal",
-      "title": "Crimson Desert Enhanced",
-      "app_id": 3321460,
-      "old_price": 4299,
-      "price": 3439,
+      "title": "Enshrouded",
+      "app_id": 1203620,
+      "old_price": 1599,
+      "price": 1279,
       "date": "19 дек. 2026"
     },
     {

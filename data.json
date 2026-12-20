@@ -1,28 +1,20 @@
 {
-  "updated_at": "20.12, 16:49",
+  "updated_at": "20.12, 21:04",
   "items": [
-    {
-      "type": "deal",
-      "title": "Detroit: Become Human",
-      "app_id": 1222140,
-      "old_price": 2999,
-      "price": 299,
-      "date": "20 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "ASTRONEER",
-      "app_id": 361420,
-      "old_price": 1100,
-      "price": 110,
-      "date": "20 дек. 2026"
-    },
     {
       "type": "deal",
       "title": "ICARUS",
       "app_id": 1149460,
       "old_price": 1400,
       "price": 140,
+      "date": "20 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Detroit: Become Human",
+      "app_id": 1222140,
+      "old_price": 2999,
+      "price": 299,
       "date": "20 дек. 2026"
     },
     {
@@ -43,10 +35,10 @@
     },
     {
       "type": "deal",
-      "title": "ELDEN RING",
-      "app_id": 1245620,
-      "old_price": 3599,
-      "price": 2339,
+      "title": "Ready or Not",
+      "app_id": 1144200,
+      "old_price": 2240,
+      "price": 896,
       "date": "20 дек. 2026"
     },
     {
@@ -55,6 +47,14 @@
       "app_id": 1086940,
       "old_price": 1999,
       "price": 1299,
+      "date": "20 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "ELDEN RING",
+      "app_id": 1245620,
+      "old_price": 3599,
+      "price": 2339,
       "date": "20 дек. 2026"
     },
     {
@@ -75,10 +75,10 @@
     },
     {
       "type": "deal",
-      "title": "Crimson Desert Enhanced",
-      "app_id": 3321460,
-      "old_price": 4299,
-      "price": 3439,
+      "title": "Enshrouded",
+      "app_id": 1203620,
+      "old_price": 1599,
+      "price": 1279,
       "date": "20 дек. 2026"
     },
     {

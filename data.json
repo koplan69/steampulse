@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12, 03:38",
+  "updated_at": "20.12, 11:38",
   "items": [
     {
       "type": "deal",
@@ -7,6 +7,22 @@
       "app_id": 1222140,
       "old_price": 2999,
       "price": 299,
+      "date": "20 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "ASTRONEER",
+      "app_id": 361420,
+      "old_price": 1100,
+      "price": 110,
+      "date": "20 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "ICARUS",
+      "app_id": 1149460,
+      "old_price": 1400,
+      "price": 140,
       "date": "20 дек. 2026"
     },
     {
@@ -27,6 +43,14 @@
     },
     {
       "type": "deal",
+      "title": "Rust",
+      "app_id": 252490,
+      "old_price": 1699,
+      "price": 849,
+      "date": "20 дек. 2026"
+    },
+    {
+      "type": "deal",
       "title": "ELDEN RING",
       "app_id": 1245620,
       "old_price": 3599,
@@ -43,14 +67,6 @@
     },
     {
       "type": "deal",
-      "title": "Black Myth: Wukong",
-      "app_id": 2358720,
-      "old_price": 3599,
-      "price": 2519,
-      "date": "20 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "Bodycam",
       "app_id": 2406770,
       "old_price": 1200,
@@ -59,26 +75,10 @@
     },
     {
       "type": "deal",
-      "title": "Crimson Desert Enhanced",
-      "app_id": 3321460,
-      "old_price": 4299,
-      "price": 3439,
-      "date": "20 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "Enshrouded",
       "app_id": 1203620,
       "old_price": 1599,
       "price": 1279,
-      "date": "20 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Standard Procedures",
-      "app_id": 3585490,
-      "old_price": 445,
-      "price": 400,
       "date": "20 дек. 2026"
     },
     {

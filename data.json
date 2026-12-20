@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12, 11:38",
+  "updated_at": "20.12, 16:49",
   "items": [
     {
       "type": "deal",
@@ -43,14 +43,6 @@
     },
     {
       "type": "deal",
-      "title": "Rust",
-      "app_id": 252490,
-      "old_price": 1699,
-      "price": 849,
-      "date": "20 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "ELDEN RING",
       "app_id": 1245620,
       "old_price": 3599,
@@ -75,10 +67,18 @@
     },
     {
       "type": "deal",
-      "title": "Enshrouded",
-      "app_id": 1203620,
-      "old_price": 1599,
-      "price": 1279,
+      "title": "BeamNG.drive",
+      "app_id": 284160,
+      "old_price": 880,
+      "price": 704,
+      "date": "20 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Crimson Desert Enhanced",
+      "app_id": 3321460,
+      "old_price": 4299,
+      "price": 3439,
       "date": "20 дек. 2026"
     },
     {

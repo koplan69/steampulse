@@ -1,14 +1,6 @@
 {
-  "updated_at": "21.12, 03:56",
+  "updated_at": "21.12, 14:13",
   "items": [
-    {
-      "type": "deal",
-      "title": "ICARUS",
-      "app_id": 1149460,
-      "old_price": 1400,
-      "price": 140,
-      "date": "21 дек. 2026"
-    },
     {
       "type": "deal",
       "title": "Detroit: Become Human",
@@ -43,6 +35,14 @@
     },
     {
       "type": "deal",
+      "title": "Rust",
+      "app_id": 252490,
+      "old_price": 1699,
+      "price": 849,
+      "date": "21 дек. 2026"
+    },
+    {
+      "type": "deal",
       "title": "Stardew Valley",
       "app_id": 413150,
       "old_price": 299,
@@ -67,18 +67,18 @@
     },
     {
       "type": "deal",
-      "title": "Bodycam",
-      "app_id": 2406770,
-      "old_price": 1200,
-      "price": 900,
+      "title": "Project Zomboid",
+      "app_id": 108600,
+      "old_price": 1050,
+      "price": 703,
       "date": "21 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Crimson Desert Enhanced",
-      "app_id": 3321460,
-      "old_price": 4299,
-      "price": 3439,
+      "title": "Bodycam",
+      "app_id": 2406770,
+      "old_price": 1200,
+      "price": 900,
       "date": "21 дек. 2026"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "22.12, 00:02",
+  "updated_at": "22.12, 13:28",
   "items": [
     {
       "type": "deal",
@@ -43,14 +43,6 @@
     },
     {
       "type": "deal",
-      "title": "Stardew Valley",
-      "app_id": 413150,
-      "old_price": 299,
-      "price": 179,
-      "date": "22 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "ELDEN RING",
       "app_id": 1245620,
       "old_price": 3599,
@@ -63,6 +55,14 @@
       "app_id": 1086940,
       "old_price": 1999,
       "price": 1299,
+      "date": "22 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Project Zomboid",
+      "app_id": 108600,
+      "old_price": 1050,
+      "price": 703,
       "date": "22 дек. 2026"
     },
     {

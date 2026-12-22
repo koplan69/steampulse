@@ -1,13 +1,21 @@
 {
-  "updated_at": "21.12, 14:13",
+  "updated_at": "22.12, 00:02",
   "items": [
+    {
+      "type": "deal",
+      "title": "ICARUS",
+      "app_id": 1149460,
+      "old_price": 1400,
+      "price": 140,
+      "date": "22 дек. 2026"
+    },
     {
       "type": "deal",
       "title": "Detroit: Become Human",
       "app_id": 1222140,
       "old_price": 2999,
       "price": 299,
-      "date": "21 дек. 2026"
+      "date": "22 дек. 2026"
     },
     {
       "type": "deal",
@@ -15,7 +23,7 @@
       "app_id": 2183900,
       "old_price": 3199,
       "price": 767,
-      "date": "21 дек. 2026"
+      "date": "22 дек. 2026"
     },
     {
       "type": "deal",
@@ -23,15 +31,7 @@
       "app_id": 1326470,
       "old_price": 1100,
       "price": 297,
-      "date": "21 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Ready or Not",
-      "app_id": 1144200,
-      "old_price": 2240,
-      "price": 896,
-      "date": "21 дек. 2026"
+      "date": "22 дек. 2026"
     },
     {
       "type": "deal",
@@ -39,7 +39,7 @@
       "app_id": 252490,
       "old_price": 1699,
       "price": 849,
-      "date": "21 дек. 2026"
+      "date": "22 дек. 2026"
     },
     {
       "type": "deal",
@@ -47,7 +47,7 @@
       "app_id": 413150,
       "old_price": 299,
       "price": 179,
-      "date": "21 дек. 2026"
+      "date": "22 дек. 2026"
     },
     {
       "type": "deal",
@@ -55,7 +55,7 @@
       "app_id": 1245620,
       "old_price": 3599,
       "price": 2339,
-      "date": "21 дек. 2026"
+      "date": "22 дек. 2026"
     },
     {
       "type": "deal",
@@ -63,15 +63,7 @@
       "app_id": 1086940,
       "old_price": 1999,
       "price": 1299,
-      "date": "21 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Project Zomboid",
-      "app_id": 108600,
-      "old_price": 1050,
-      "price": 703,
-      "date": "21 дек. 2026"
+      "date": "22 дек. 2026"
     },
     {
       "type": "deal",
@@ -79,7 +71,15 @@
       "app_id": 2406770,
       "old_price": 1200,
       "price": 900,
-      "date": "21 дек. 2026"
+      "date": "22 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Crimson Desert Enhanced",
+      "app_id": 3321460,
+      "old_price": 4299,
+      "price": 3439,
+      "date": "22 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "21 дек. 2026"
+      "date": "22 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "21 дек. 2026"
+      "date": "22 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "21 дек. 2026"
+      "date": "22 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,7 +111,7 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "21 дек. 2026"
+      "date": "22 дек. 2026"
     },
     {
       "type": "news",

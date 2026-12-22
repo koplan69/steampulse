@@ -1,5 +1,5 @@
 {
-  "updated_at": "22.12, 13:28",
+  "updated_at": "22.12, 22:44",
   "items": [
     {
       "type": "deal",
@@ -35,10 +35,26 @@
     },
     {
       "type": "deal",
+      "title": "Ready or Not",
+      "app_id": 1144200,
+      "old_price": 2240,
+      "price": 896,
+      "date": "22 дек. 2026"
+    },
+    {
+      "type": "deal",
       "title": "Rust",
       "app_id": 252490,
       "old_price": 1699,
       "price": 849,
+      "date": "22 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "ARC Raiders",
+      "app_id": 1808500,
+      "old_price": 3220,
+      "price": 1610,
       "date": "22 дек. 2026"
     },
     {
@@ -59,26 +75,10 @@
     },
     {
       "type": "deal",
-      "title": "Project Zomboid",
-      "app_id": 108600,
-      "old_price": 1050,
-      "price": 703,
-      "date": "22 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "Bodycam",
       "app_id": 2406770,
       "old_price": 1200,
       "price": 900,
-      "date": "22 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Crimson Desert Enhanced",
-      "app_id": 3321460,
-      "old_price": 4299,
-      "price": 3439,
       "date": "22 дек. 2026"
     },
     {
@@ -115,11 +115,11 @@
     },
     {
       "type": "news",
-      "title": "Tau Weekend Alerts Are Live!",
-      "excerpt": "Your journey to Tau awaits, Tenno! Whether you’re already exploring everything our latest update has to offer or are still working your way towards Tau, jump into Warframe this weekend and take advant...",
-      "date": "18 дек. 2026",
+      "title": "Prime Resurgence New Year’s Event 2027",
+      "excerpt": "Kick off the new year by expanding your Arsenal, Tenno! The Prime Resurgence New Year’s Event begins on January 7 at 2 p.m. ET! ...",
+      "date": "22 дек. 2026",
       "app_id": 230410,
-      "url": "https://store.steampowered.com/news/app/230410/view/1852363463739317"
+      "url": "https://store.steampowered.com/news/app/230410/view/1852363463752582"
     },
     {
       "type": "news",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "23.12, 04:46",
+  "updated_at": "23.12, 13:05",
   "items": [
     {
       "type": "deal",
@@ -35,6 +35,14 @@
     },
     {
       "type": "deal",
+      "title": "Ready or Not",
+      "app_id": 1144200,
+      "old_price": 2240,
+      "price": 896,
+      "date": "23 дек. 2026"
+    },
+    {
+      "type": "deal",
       "title": "Rust",
       "app_id": 252490,
       "old_price": 1699,
@@ -43,10 +51,10 @@
     },
     {
       "type": "deal",
-      "title": "Stardew Valley",
-      "app_id": 413150,
-      "old_price": 299,
-      "price": 179,
+      "title": "ELDEN RING",
+      "app_id": 1245620,
+      "old_price": 3599,
+      "price": 2339,
       "date": "23 дек. 2026"
     },
     {
@@ -55,14 +63,6 @@
       "app_id": 1086940,
       "old_price": 1999,
       "price": 1299,
-      "date": "23 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "ELDEN RING",
-      "app_id": 1245620,
-      "old_price": 3599,
-      "price": 2339,
       "date": "23 дек. 2026"
     },
     {

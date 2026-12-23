@@ -1,5 +1,5 @@
 {
-  "updated_at": "23.12, 13:05",
+  "updated_at": "23.12, 22:34",
   "items": [
     {
       "type": "deal",
@@ -51,18 +51,18 @@
     },
     {
       "type": "deal",
-      "title": "ELDEN RING",
-      "app_id": 1245620,
-      "old_price": 3599,
-      "price": 2339,
-      "date": "23 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "Baldur's Gate 3",
       "app_id": 1086940,
       "old_price": 1999,
       "price": 1299,
+      "date": "23 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "ELDEN RING",
+      "app_id": 1245620,
+      "old_price": 3599,
+      "price": 2339,
       "date": "23 дек. 2026"
     },
     {

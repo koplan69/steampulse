@@ -1,5 +1,5 @@
 {
-  "updated_at": "24.12, 04:52",
+  "updated_at": "24.12, 13:14",
   "items": [
     {
       "type": "deal",
@@ -7,6 +7,14 @@
       "app_id": 1149460,
       "old_price": 1400,
       "price": 140,
+      "date": "24 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Detroit: Become Human",
+      "app_id": 1222140,
+      "old_price": 2999,
+      "price": 299,
       "date": "24 дек. 2026"
     },
     {
@@ -35,10 +43,10 @@
     },
     {
       "type": "deal",
-      "title": "Stardew Valley",
-      "app_id": 413150,
-      "old_price": 299,
-      "price": 179,
+      "title": "Baldur's Gate 3",
+      "app_id": 1086940,
+      "old_price": 1999,
+      "price": 1299,
       "date": "24 дек. 2026"
     },
     {
@@ -47,14 +55,6 @@
       "app_id": 1245620,
       "old_price": 3599,
       "price": 2339,
-      "date": "24 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Baldur's Gate 3",
-      "app_id": 1086940,
-      "old_price": 1999,
-      "price": 1299,
       "date": "24 дек. 2026"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "23.12, 22:34",
+  "updated_at": "24.12, 04:52",
   "items": [
     {
       "type": "deal",
@@ -7,15 +7,7 @@
       "app_id": 1149460,
       "old_price": 1400,
       "price": 140,
-      "date": "23 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Detroit: Become Human",
-      "app_id": 1222140,
-      "old_price": 2999,
-      "price": 299,
-      "date": "23 дек. 2026"
+      "date": "24 дек. 2026"
     },
     {
       "type": "deal",
@@ -23,7 +15,7 @@
       "app_id": 2183900,
       "old_price": 3199,
       "price": 767,
-      "date": "23 дек. 2026"
+      "date": "24 дек. 2026"
     },
     {
       "type": "deal",
@@ -31,15 +23,7 @@
       "app_id": 1326470,
       "old_price": 1100,
       "price": 297,
-      "date": "23 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Ready or Not",
-      "app_id": 1144200,
-      "old_price": 2240,
-      "price": 896,
-      "date": "23 дек. 2026"
+      "date": "24 дек. 2026"
     },
     {
       "type": "deal",
@@ -47,15 +31,15 @@
       "app_id": 252490,
       "old_price": 1699,
       "price": 849,
-      "date": "23 дек. 2026"
+      "date": "24 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Baldur's Gate 3",
-      "app_id": 1086940,
-      "old_price": 1999,
-      "price": 1299,
-      "date": "23 дек. 2026"
+      "title": "Stardew Valley",
+      "app_id": 413150,
+      "old_price": 299,
+      "price": 179,
+      "date": "24 дек. 2026"
     },
     {
       "type": "deal",
@@ -63,7 +47,15 @@
       "app_id": 1245620,
       "old_price": 3599,
       "price": 2339,
-      "date": "23 дек. 2026"
+      "date": "24 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Baldur's Gate 3",
+      "app_id": 1086940,
+      "old_price": 1999,
+      "price": 1299,
+      "date": "24 дек. 2026"
     },
     {
       "type": "deal",
@@ -71,7 +63,7 @@
       "app_id": 108600,
       "old_price": 1050,
       "price": 703,
-      "date": "23 дек. 2026"
+      "date": "24 дек. 2026"
     },
     {
       "type": "deal",
@@ -79,7 +71,15 @@
       "app_id": 2406770,
       "old_price": 1200,
       "price": 900,
-      "date": "23 дек. 2026"
+      "date": "24 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Hollow Knight: Silksong",
+      "app_id": 1030300,
+      "old_price": 710,
+      "price": 532,
+      "date": "24 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "23 дек. 2026"
+      "date": "24 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "23 дек. 2026"
+      "date": "24 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "23 дек. 2026"
+      "date": "24 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,7 +111,7 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "23 дек. 2026"
+      "date": "24 дек. 2026"
     },
     {
       "type": "news",

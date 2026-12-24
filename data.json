@@ -1,5 +1,5 @@
 {
-  "updated_at": "24.12, 13:14",
+  "updated_at": "24.12, 22:29",
   "items": [
     {
       "type": "deal",
@@ -7,14 +7,6 @@
       "app_id": 1149460,
       "old_price": 1400,
       "price": 140,
-      "date": "24 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Detroit: Become Human",
-      "app_id": 1222140,
-      "old_price": 2999,
-      "price": 299,
       "date": "24 дек. 2026"
     },
     {
@@ -35,18 +27,18 @@
     },
     {
       "type": "deal",
-      "title": "Rust",
-      "app_id": 252490,
-      "old_price": 1699,
-      "price": 849,
+      "title": "Ready or Not",
+      "app_id": 1144200,
+      "old_price": 2240,
+      "price": 896,
       "date": "24 дек. 2026"
     },
     {
       "type": "deal",
-      "title": "Baldur's Gate 3",
-      "app_id": 1086940,
-      "old_price": 1999,
-      "price": 1299,
+      "title": "Rust",
+      "app_id": 252490,
+      "old_price": 1699,
+      "price": 849,
       "date": "24 дек. 2026"
     },
     {
@@ -59,10 +51,10 @@
     },
     {
       "type": "deal",
-      "title": "Project Zomboid",
-      "app_id": 108600,
-      "old_price": 1050,
-      "price": 703,
+      "title": "Baldur's Gate 3",
+      "app_id": 1086940,
+      "old_price": 1999,
+      "price": 1299,
       "date": "24 дек. 2026"
     },
     {
@@ -75,10 +67,18 @@
     },
     {
       "type": "deal",
-      "title": "Hollow Knight: Silksong",
-      "app_id": 1030300,
-      "old_price": 710,
-      "price": 532,
+      "title": "Enshrouded",
+      "app_id": 1203620,
+      "old_price": 1599,
+      "price": 1279,
+      "date": "24 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Crimson Desert Enhanced",
+      "app_id": 3321460,
+      "old_price": 4299,
+      "price": 3439,
       "date": "24 дек. 2026"
     },
     {
@@ -115,19 +115,19 @@
     },
     {
       "type": "news",
+      "title": "Warframe Over the Holidays",
+      "excerpt": "The whole team at Digital Extremes wishes you and your loved ones a safe, relaxing and very happy holiday season! Whether your schedule is jam-packed with visits to family and friends, or you're just ...",
+      "date": "24 дек. 2026",
+      "app_id": 230410,
+      "url": "https://store.steampowered.com/news/app/230410/view/1852363463760547"
+    },
+    {
+      "type": "news",
       "title": "Apex Legends™ End of Year Sale",
       "excerpt": "From December 22 - January 5, enjoy limited-time discounts on bundles and more. Check out the End of Year Sale for Apex Packs (not available in all territories) and Bundles including Legendary skins f...",
       "date": "23 дек. 2026",
       "app_id": 1172470,
       "url": "https://store.steampowered.com/news/app/1172470/view/1852363463753330"
-    },
-    {
-      "type": "news",
-      "title": "Prime Resurgence New Year’s Event 2027",
-      "excerpt": "Kick off the new year by expanding your Arsenal, Tenno! The Prime Resurgence New Year’s Event begins on January 7 at 2 p.m. ET! ...",
-      "date": "22 дек. 2026",
-      "app_id": 230410,
-      "url": "https://store.steampowered.com/news/app/230410/view/1852363463752582"
     },
     {
       "type": "news",

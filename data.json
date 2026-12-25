@@ -1,5 +1,5 @@
 {
-  "updated_at": "25.12, 13:03",
+  "updated_at": "25.12, 22:28",
   "items": [
     {
       "type": "deal",
@@ -15,6 +15,14 @@
       "app_id": 1326470,
       "old_price": 1100,
       "price": 297,
+      "date": "25 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Ready or Not",
+      "app_id": 1144200,
+      "old_price": 2240,
+      "price": 896,
       "date": "25 дек. 2026"
     },
     {
@@ -59,10 +67,10 @@
     },
     {
       "type": "deal",
-      "title": "Hollow Knight: Silksong",
-      "app_id": 1030300,
-      "old_price": 710,
-      "price": 532,
+      "title": "BeamNG.drive",
+      "app_id": 284160,
+      "old_price": 880,
+      "price": 704,
       "date": "25 дек. 2026"
     },
     {
@@ -71,14 +79,6 @@
       "app_id": 3321460,
       "old_price": 4299,
       "price": 3439,
-      "date": "25 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "BeamNG.drive",
-      "app_id": 284160,
-      "old_price": 880,
-      "price": 704,
       "date": "25 дек. 2026"
     },
     {

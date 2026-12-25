@@ -1,5 +1,5 @@
 {
-  "updated_at": "25.12, 04:38",
+  "updated_at": "25.12, 13:03",
   "items": [
     {
       "type": "deal",
@@ -19,14 +19,6 @@
     },
     {
       "type": "deal",
-      "title": "Ready or Not",
-      "app_id": 1144200,
-      "old_price": 2240,
-      "price": 896,
-      "date": "25 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "Rust",
       "app_id": 252490,
       "old_price": 1699,
@@ -35,10 +27,10 @@
     },
     {
       "type": "deal",
-      "title": "Stardew Valley",
-      "app_id": 413150,
-      "old_price": 299,
-      "price": 179,
+      "title": "ELDEN RING",
+      "app_id": 1245620,
+      "old_price": 3599,
+      "price": 2339,
       "date": "25 дек. 2026"
     },
     {
@@ -51,10 +43,10 @@
     },
     {
       "type": "deal",
-      "title": "ELDEN RING",
-      "app_id": 1245620,
-      "old_price": 3599,
-      "price": 2339,
+      "title": "Project Zomboid",
+      "app_id": 108600,
+      "old_price": 1050,
+      "price": 703,
       "date": "25 дек. 2026"
     },
     {
@@ -79,6 +71,14 @@
       "app_id": 3321460,
       "old_price": 4299,
       "price": 3439,
+      "date": "25 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "BeamNG.drive",
+      "app_id": 284160,
+      "old_price": 880,
+      "price": 704,
       "date": "25 дек. 2026"
     },
     {

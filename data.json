@@ -1,5 +1,5 @@
 {
-  "updated_at": "25.12, 22:28",
+  "updated_at": "26.12, 04:35",
   "items": [
     {
       "type": "deal",
@@ -7,7 +7,7 @@
       "app_id": 2183900,
       "old_price": 3199,
       "price": 767,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
     },
     {
       "type": "deal",
@@ -15,7 +15,7 @@
       "app_id": 1326470,
       "old_price": 1100,
       "price": 297,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
     },
     {
       "type": "deal",
@@ -23,7 +23,7 @@
       "app_id": 1144200,
       "old_price": 2240,
       "price": 896,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
     },
     {
       "type": "deal",
@@ -31,7 +31,7 @@
       "app_id": 252490,
       "old_price": 1699,
       "price": 849,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
     },
     {
       "type": "deal",
@@ -39,7 +39,7 @@
       "app_id": 1245620,
       "old_price": 3599,
       "price": 2339,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
     },
     {
       "type": "deal",
@@ -47,7 +47,7 @@
       "app_id": 1086940,
       "old_price": 1999,
       "price": 1299,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
     },
     {
       "type": "deal",
@@ -55,7 +55,7 @@
       "app_id": 108600,
       "old_price": 1050,
       "price": 703,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
     },
     {
       "type": "deal",
@@ -63,15 +63,7 @@
       "app_id": 2406770,
       "old_price": 1200,
       "price": 900,
-      "date": "25 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "BeamNG.drive",
-      "app_id": 284160,
-      "old_price": 880,
-      "price": 704,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
     },
     {
       "type": "deal",
@@ -79,7 +71,15 @@
       "app_id": 3321460,
       "old_price": 4299,
       "price": 3439,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "BeamNG.drive",
+      "app_id": 284160,
+      "old_price": 880,
+      "price": 704,
+      "date": "26 дек. 2026"
     },
     {
       "type": "deal",
@@ -87,7 +87,7 @@
       "app_id": 730,
       "old_price": 0,
       "price": 0,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
     },
     {
       "type": "deal",
@@ -95,7 +95,7 @@
       "app_id": 570,
       "old_price": 0,
       "price": 0,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
     },
     {
       "type": "deal",
@@ -103,7 +103,7 @@
       "app_id": 1172470,
       "old_price": 0,
       "price": 0,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
     },
     {
       "type": "deal",
@@ -111,7 +111,7 @@
       "app_id": 230410,
       "old_price": 0,
       "price": 0,
-      "date": "25 дек. 2026"
+      "date": "26 дек. 2026"
     },
     {
       "type": "news",

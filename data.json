@@ -1,12 +1,12 @@
 {
-  "updated_at": "27.12, 12:40",
+  "updated_at": "27.12, 21:53",
   "items": [
     {
       "type": "deal",
-      "title": "Detroit: Become Human",
-      "app_id": 1222140,
-      "old_price": 2999,
-      "price": 299,
+      "title": "ICARUS",
+      "app_id": 1149460,
+      "old_price": 1400,
+      "price": 140,
       "date": "27 дек. 2026"
     },
     {
@@ -35,14 +35,6 @@
     },
     {
       "type": "deal",
-      "title": "Baldur's Gate 3",
-      "app_id": 1086940,
-      "old_price": 1999,
-      "price": 1299,
-      "date": "27 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "ELDEN RING",
       "app_id": 1245620,
       "old_price": 3599,
@@ -51,10 +43,26 @@
     },
     {
       "type": "deal",
+      "title": "Baldur's Gate 3",
+      "app_id": 1086940,
+      "old_price": 1999,
+      "price": 1299,
+      "date": "27 дек. 2026"
+    },
+    {
+      "type": "deal",
       "title": "Project Zomboid",
       "app_id": 108600,
       "old_price": 1050,
       "price": 703,
+      "date": "27 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Satisfactory",
+      "app_id": 526870,
+      "old_price": 1300,
+      "price": 910,
       "date": "27 дек. 2026"
     },
     {
@@ -71,14 +79,6 @@
       "app_id": 284160,
       "old_price": 880,
       "price": 704,
-      "date": "27 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "Enshrouded",
-      "app_id": 1203620,
-      "old_price": 1599,
-      "price": 1279,
       "date": "27 дек. 2026"
     },
     {

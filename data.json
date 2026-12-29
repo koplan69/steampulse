@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.12, 01:28",
+  "updated_at": "29.12, 14:32",
   "items": [
     {
       "type": "deal",
@@ -15,14 +15,6 @@
       "app_id": 1326470,
       "old_price": 1100,
       "price": 297,
-      "date": "29 дек. 2026"
-    },
-    {
-      "type": "deal",
-      "title": "The Outlast Trials",
-      "app_id": 1304930,
-      "old_price": 1300,
-      "price": 390,
       "date": "29 дек. 2026"
     },
     {
@@ -43,10 +35,10 @@
     },
     {
       "type": "deal",
-      "title": "7 Days to Die",
-      "app_id": 251570,
-      "old_price": 1500,
-      "price": 825,
+      "title": "ELDEN RING",
+      "app_id": 1245620,
+      "old_price": 3599,
+      "price": 2339,
       "date": "29 дек. 2026"
     },
     {
@@ -59,10 +51,18 @@
     },
     {
       "type": "deal",
-      "title": "ELDEN RING",
-      "app_id": 1245620,
-      "old_price": 3599,
-      "price": 2339,
+      "title": "Project Zomboid",
+      "app_id": 108600,
+      "old_price": 1050,
+      "price": 703,
+      "date": "29 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Satisfactory",
+      "app_id": 526870,
+      "old_price": 1300,
+      "price": 910,
       "date": "29 дек. 2026"
     },
     {

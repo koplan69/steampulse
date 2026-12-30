@@ -1,5 +1,5 @@
 {
-  "updated_at": "30.12, 04:55",
+  "updated_at": "30.12, 13:39",
   "items": [
     {
       "type": "deal",
@@ -15,6 +15,14 @@
       "app_id": 1326470,
       "old_price": 1100,
       "price": 297,
+      "date": "30 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Ready or Not",
+      "app_id": 1144200,
+      "old_price": 2240,
+      "price": 896,
       "date": "30 дек. 2026"
     },
     {
@@ -51,14 +59,6 @@
     },
     {
       "type": "deal",
-      "title": "Satisfactory",
-      "app_id": 526870,
-      "old_price": 1300,
-      "price": 910,
-      "date": "30 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "Bodycam",
       "app_id": 2406770,
       "old_price": 1200,
@@ -67,10 +67,10 @@
     },
     {
       "type": "deal",
-      "title": "Crimson Desert Enhanced",
-      "app_id": 3321460,
-      "old_price": 4299,
-      "price": 3439,
+      "title": "Hollow Knight: Silksong",
+      "app_id": 1030300,
+      "old_price": 710,
+      "price": 532,
       "date": "30 дек. 2026"
     },
     {

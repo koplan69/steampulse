@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12, 04:58",
+  "updated_at": "31.12, 13:53",
   "items": [
     {
       "type": "deal",
@@ -35,14 +35,6 @@
     },
     {
       "type": "deal",
-      "title": "ARC Raiders",
-      "app_id": 1808500,
-      "old_price": 3220,
-      "price": 1610,
-      "date": "31 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "Baldur's Gate 3",
       "app_id": 1086940,
       "old_price": 1999,
@@ -59,6 +51,14 @@
     },
     {
       "type": "deal",
+      "title": "Project Zomboid",
+      "app_id": 108600,
+      "old_price": 1050,
+      "price": 703,
+      "date": "31 дек. 2026"
+    },
+    {
+      "type": "deal",
       "title": "Bodycam",
       "app_id": 2406770,
       "old_price": 1200,
@@ -67,18 +67,18 @@
     },
     {
       "type": "deal",
-      "title": "Crimson Desert Enhanced",
-      "app_id": 3321460,
-      "old_price": 4299,
-      "price": 3439,
-      "date": "31 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "BeamNG.drive",
       "app_id": 284160,
       "old_price": 880,
       "price": 704,
+      "date": "31 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Crimson Desert Enhanced",
+      "app_id": 3321460,
+      "old_price": 4299,
+      "price": 3439,
       "date": "31 дек. 2026"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12, 13:53",
+  "updated_at": "31.12, 23:09",
   "items": [
     {
       "type": "deal",
@@ -35,18 +35,18 @@
     },
     {
       "type": "deal",
-      "title": "Baldur's Gate 3",
-      "app_id": 1086940,
-      "old_price": 1999,
-      "price": 1299,
-      "date": "31 дек. 2026"
-    },
-    {
-      "type": "deal",
       "title": "ELDEN RING",
       "app_id": 1245620,
       "old_price": 3599,
       "price": 2339,
+      "date": "31 дек. 2026"
+    },
+    {
+      "type": "deal",
+      "title": "Baldur's Gate 3",
+      "app_id": 1086940,
+      "old_price": 1999,
+      "price": 1299,
       "date": "31 дек. 2026"
     },
     {
@@ -115,11 +115,11 @@
     },
     {
       "type": "news",
-      "title": "Warframe Over the Holidays",
-      "excerpt": "The whole team at Digital Extremes wishes you and your loved ones a safe, relaxing and very happy holiday season! Whether your schedule is jam-packed with visits to family and friends, or you're just ...",
-      "date": "24 дек. 2026",
+      "title": "Digital Extremes рассказала о планах Warframe на 2027 год: сложность, переработка Loki и усиление Заражённых",
+      "excerpt": "Warframe существует более десяти лет и за это время прошла через множество эпох. В последней версии игры урон резко вырос, а новые варфреймы получили способности, позволяющие быстро зачищать помещения...",
+      "date": "31 дек. 2026",
       "app_id": 230410,
-      "url": "https://store.steampowered.com/news/app/230410/view/1852363463760547"
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463783200"
     },
     {
       "type": "news",

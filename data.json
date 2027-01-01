@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.01, 05:21",
+  "updated_at": "01.01, 14:29",
   "items": [
     {
       "type": "deal",
@@ -67,18 +67,18 @@
     },
     {
       "type": "deal",
-      "title": "Crimson Desert Enhanced",
-      "app_id": 3321460,
-      "old_price": 4299,
-      "price": 3439,
-      "date": "1 янв. 2027"
-    },
-    {
-      "type": "deal",
       "title": "BeamNG.drive",
       "app_id": 284160,
       "old_price": 880,
       "price": 704,
+      "date": "1 янв. 2027"
+    },
+    {
+      "type": "deal",
+      "title": "Crimson Desert Enhanced",
+      "app_id": 3321460,
+      "old_price": 4299,
+      "price": 3439,
       "date": "1 янв. 2027"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.01, 14:29",
+  "updated_at": "01.01, 23:14",
   "items": [
     {
       "type": "deal",
@@ -15,14 +15,6 @@
       "app_id": 1326470,
       "old_price": 1100,
       "price": 297,
-      "date": "1 янв. 2027"
-    },
-    {
-      "type": "deal",
-      "title": "Ready or Not",
-      "app_id": 1144200,
-      "old_price": 2240,
-      "price": 896,
       "date": "1 янв. 2027"
     },
     {
@@ -67,10 +59,10 @@
     },
     {
       "type": "deal",
-      "title": "BeamNG.drive",
-      "app_id": 284160,
-      "old_price": 880,
-      "price": 704,
+      "title": "Enshrouded",
+      "app_id": 1203620,
+      "old_price": 1599,
+      "price": 1279,
       "date": "1 янв. 2027"
     },
     {
@@ -79,6 +71,14 @@
       "app_id": 3321460,
       "old_price": 4299,
       "price": 3439,
+      "date": "1 янв. 2027"
+    },
+    {
+      "type": "deal",
+      "title": "BeamNG.drive",
+      "app_id": 284160,
+      "old_price": 880,
+      "price": 704,
       "date": "1 янв. 2027"
     },
     {

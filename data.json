@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.01, 04:50",
+  "updated_at": "02.01, 12:59",
   "items": [
     {
       "type": "deal",
@@ -19,10 +19,10 @@
     },
     {
       "type": "deal",
-      "title": "DayZ",
-      "app_id": 221100,
-      "old_price": 2790,
-      "price": 1255,
+      "title": "Ready or Not",
+      "app_id": 1144200,
+      "old_price": 2240,
+      "price": 896,
       "date": "2 янв. 2027"
     },
     {
@@ -67,18 +67,18 @@
     },
     {
       "type": "deal",
-      "title": "Crimson Desert Enhanced",
-      "app_id": 3321460,
-      "old_price": 4299,
-      "price": 3439,
-      "date": "2 янв. 2027"
-    },
-    {
-      "type": "deal",
       "title": "Enshrouded",
       "app_id": 1203620,
       "old_price": 1599,
       "price": 1279,
+      "date": "2 янв. 2027"
+    },
+    {
+      "type": "deal",
+      "title": "BeamNG.drive",
+      "app_id": 284160,
+      "old_price": 880,
+      "price": 704,
       "date": "2 янв. 2027"
     },
     {
